@@ -29,9 +29,9 @@ côté) : prix accessibles qui rentabilisent ses créations, sans viser un salai
 - **FAQ** (`#questions`, menu « Questions » + pied de page) : 9 questions, réponses tirées des
   infos validées (couleurs, autres modèles, âge/yeux, délais, livraison, cadeau, matières,
   entretien, retours).
-- **Réglage `EXEMPLES`** (dans `index.html`) : `true` = avis, galerie « Chez vous » et fil
-  Instagram/TikTok d'exemple visibles ; **mettre `false` au lancement** (faux avis interdits) →
-  ces sections et le menu « Avis » disparaissent. Vrais avis prévus : proches ayant déjà acheté
+- **Réglage `EXEMPLES`** (dans `index.html`) : **`false` depuis le 30/11/2026** (demande de
+  l'utilisateur) → avis, galerie « Chez vous », fil Instagram/TikTok d'exemple et menu « Avis »
+  masqués. Les remettre (`true`) seulement avec de vrais avis. Vrais avis prévus : proches ayant déjà acheté
   (avis Google aussi).
 - **Couleurs modifiables** (peluches, attrape-rêves et Noël) : encart sur chaque fiche « Toutes les
   couleurs sont modifiables » + bouton « Demander d'autres couleurs » (formulaire pré-rempli).
@@ -126,7 +126,7 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
 5. À réception du SIRET : Bourso Business, URSSAF, assurance RC Pro, **médiateur de la
    consommation**, puis rédiger **mentions légales, CGV, confidentialité**.
 6. Brancher le paiement, le formulaire sur-mesure et la newsletter (service d'envoi à choisir) ;
-   passer `EXEMPLES` à `false`, puis ajouter les vrais avis (proches, avis Google).
+   ajouter les vrais avis (proches, avis Google) dans `REVIEWS`, puis repasser `EXEMPLES` à `true`.
 7. Migrer vers un hébergement compatible avec la vente (Netlify / Cloudflare Pages) + domaine
    (le nom du site pourra changer à la création de l'entreprise) ; mettre à jour `og:url` et
    `og:image` dans l'en-tête de `index.html`, et régénérer l'image d'aperçu si le nom change.
@@ -137,7 +137,7 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
 ## 6. Points à corriger / à surveiller
 - Formulaires (sur-mesure, avis, newsletter) : affichage seulement, rien n'est envoyé.
 - Liens Instagram / TikTok génériques (instagram.com, tiktok.com).
-- Avis, galerie « Chez vous » et fil social = contenus d'exemple.
+- Avis, galerie « Chez vous » et fil social d'exemple : masqués (`EXEMPLES=false`).
 - Gilet kaki (fil jaune) et débardeur (traces grises) : défauts visibles sur les photos (si remis).
 - Poids des colis estimés : à peser pour de vrai.
 - Fichiers d'impression (autocollants Ø 5 cm, carte merci A6 recto/verso, carte de soins A6)

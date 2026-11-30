@@ -983,7 +983,7 @@ function portraitArt(){
 }
 /* Contenus d'exemple (avis, galerie « Chez vous », fil Instagram/TikTok).
    Mettre false au lancement : ces sections disparaissent jusqu'à l'arrivée des vrais avis. */
-const EXEMPLES=true;
+const EXEMPLES=false;
 const FEATURED=["lutin","casse-or","nuit-marine","dragon","chien","ciel-ete","abeille","monstre"];
 function homeGrid(){
   const list=S.filter==="all"?FEATURED.map(id=>PRODUCTS.find(p=>p.id===id)):PRODUCTS.filter(p=>p.cat===S.filter&&p.mode!=="custom").slice(0,8);
