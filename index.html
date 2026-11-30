@@ -156,6 +156,7 @@ img.photo{display:block;width:100%;height:100%;object-fit:cover;background:#FBFB
 .pill.order{background:var(--warn-soft);color:var(--warn)}
 .pill.custom{background:var(--accent-soft);color:var(--deep)}
 .pill.low{background:var(--accent-soft);color:var(--deep)}
+.pill.sold{background:var(--surface-2);color:var(--ink-soft)}
 .add-mini{border:0;width:40px;height:40px;border-radius:50%;background:var(--accent-soft);color:var(--deep);display:grid;place-items:center;flex:none}
 .add-mini:hover{background:var(--accent);color:var(--on-accent)}
 
@@ -407,7 +408,6 @@ footer.site{background:var(--surface);border-top:1px solid var(--line);margin-to
         <div class="foot-links">
           <button data-go="shop" data-cat="peluches">Peluches au crochet</button>
           <button data-go="shop" data-cat="noel">Décorations de Noël</button>
-          <button data-go="shop" data-cat="vetements">Vêtements au crochet</button>
           <button data-go="shop" data-cat="reves">Attrape-rêves</button>
           <button data-go="product" data-id="surmesure">Personnaliser un attrape-rêves</button>
           <button data-go="custom">Projet sur-mesure</button>
@@ -513,10 +513,10 @@ const PRODUCTS=[
   {id:"tortue",cat:"peluches",name:"Tortue des mers",sub:"Peluche au crochet · 10 cm",mode:"stock",stock:1,price:22,draft:false,fair:{mat:1.5,h:3},weight:70,dims:[16, 14, 10],size:"10 cm",care:"peluche",
    photos:["img/tortue.jpg", "img/tortue-profil.jpg"],
    desc:"Une tortue à carapace crochetée, douce et rassurante, qui se pose partout."},
-  {id:"abeille",cat:"peluches",name:"Petite abeille",sub:"Peluche au crochet · 50 cm",mode:"stock",stock:1,price:59,draft:false,fair:{mat:5,h:10},weight:380,dims:[54, 30, 15],size:"50 cm de haut",care:"peluche",
+  {id:"abeille",eyes:"crochet",cat:"peluches",name:"Petite abeille",sub:"Peluche au crochet · 50 cm",mode:"stock",stock:1,price:59,draft:false,fair:{mat:5,h:10},weight:380,dims:[54, 30, 15],size:"50 cm de haut",care:"peluche",
    photos:["img/abeille.jpg", "img/abeille-detail.jpg"],
    desc:"Une abeille rayée aux petites ailes, gaie et colorée, pour les amoureux du jardin."},
-  {id:"epouvantail",cat:"peluches",name:"Épouvantail",sub:"Poupée au crochet · 34 cm",mode:"stock",stock:1,price:39,draft:false,fair:{mat:3,h:4.5},weight:280,dims:[38, 25, 14],size:"34 cm de haut",care:"poupee",
+  {id:"epouvantail",eyes:"crochet",cat:"peluches",name:"Épouvantail",sub:"Poupée au crochet · 34 cm",mode:"stock",stock:1,price:39,draft:false,fair:{mat:3,h:4.5},weight:280,dims:[38, 25, 14],size:"34 cm de haut",care:"poupee",
    photos:["img/epouvantail.jpg", "img/epouvantail-detail.jpg"],
    desc:"Chapeau de paille, chemise rapiécée et sourire tranquille : un épouvantail de caractère pour une déco d'automne."},
   {id:"baleine-jaune",cat:"peluches",name:"Petite baleine jaune",sub:"Mini doudou au crochet · 7 cm",mode:"stock",stock:1,price:12,draft:false,fair:{mat:0.5,h:0.75},weight:40,dims:[14, 12, 8],size:"7 cm",care:"peluche",
@@ -531,10 +531,10 @@ const PRODUCTS=[
   {id:"hippo-vert",cat:"peluches",name:"Doudou hippopotame vert",sub:"Doudou plat au crochet · 40 cm",mode:"stock",stock:1,price:39,draft:false,fair:{mat:3,h:4.5},weight:180,dims:[42, 30, 8],size:"40 cm",care:"peluche",
    photos:["img/hippo-vert.jpg", "img/hippos.jpg"],
    desc:"Le même doudou hippopotame en vert tendre : léger, souple, à emporter partout."},
-  {id:"pieuvre",cat:"peluches",name:"Petite pieuvre",sub:"Doudou au crochet · 14 cm",mode:"stock",stock:1,price:22,draft:false,fair:{mat:1.5,h:3},weight:90,dims:[18, 16, 10],size:"14 cm",care:"peluche",
+  {id:"pieuvre",eyes:"crochet",cat:"peluches",name:"Petite pieuvre",sub:"Doudou au crochet · 14 cm",mode:"stock",stock:1,price:22,draft:false,fair:{mat:1.5,h:3},weight:90,dims:[18, 16, 10],size:"14 cm",care:"peluche",
    photos:["img/pieuvre.jpg"],
    desc:"Une pieuvre aux tentacules frisés, un classique des doudous au crochet, rassurant et tout doux."},
-  {id:"grenouille",cat:"peluches",name:"Grenouille Rainette",sub:"Peluche au crochet · 15 cm",mode:"stock",stock:1,price:22,draft:false,fair:{mat:1.5,h:3},weight:120,dims:[20,16,12],size:"15 cm de haut",care:"peluche",
+  {id:"grenouille",eyes:"crochet",cat:"peluches",name:"Grenouille Rainette",sub:"Peluche au crochet · 15 cm",mode:"stock",stock:1,price:22,draft:false,fair:{mat:1.5,h:3},weight:120,dims:[20,16,12],size:"15 cm de haut",care:"peluche",
    photos:["img/grenouille.jpg"],
    desc:"Une petite grenouille vert tendre aux yeux ronds et au ventre plus foncé, assise bien sagement : une peluche douce et rigolote pour une chambre d'enfant ou une étagère."},
   {id:"gorille",cat:"peluches",name:"Gorille Câlin",sub:"Peluche au crochet",mode:"stock",stock:1,price:45,draft:false,weight:350,dims:[38,30,20],care:"peluche",
@@ -558,9 +558,9 @@ const PRODUCTS=[
   {id:"loutre",cat:"peluches",name:"Loutre Fête",sub:"Peluche au crochet",mode:"stock",stock:1,price:39,draft:false,weight:280,dims:[34,26,14],care:"peluche",
    photos:["img/loutre.jpg","img/loutre-profil.jpg"],
    desc:"Une loutre toute ronde coiffée d'un chapeau pointu à rayures et pompon, qui serre contre elle un petit cadeau noué d'un ruban jaune. Une peluche joyeuse, idéale pour un anniversaire."},
-  {id:"dragon",cat:"peluches",name:"Dragon des Neiges",sub:"Peluche au crochet",mode:"stock",stock:1,price:49,draft:false,weight:400,dims:[44,30,20],care:"peluche",
+  {id:"dragon",eyes:"crochet",cat:"peluches",name:"Dragon des Neiges",sub:"Peluche au crochet",mode:"stock",stock:1,price:49,draft:false,weight:400,dims:[44,30,20],care:"peluche",
    photos:["img/dragon-face.jpg","img/dragon.jpg","img/dragon-dos.jpg"],
-   desc:"Un grand dragon crème et bleu ardoise aux yeux verts brodés, avec ses cornes, ses grandes ailes, ses griffes et la crête de piquants qui court de la tête jusqu'au bout de la queue. Une pièce pleine de détails, crochetée et assemblée à la main."},
+   desc:"Un grand dragon crème et bleu ardoise aux yeux verts crochetés, avec ses cornes, ses grandes ailes, ses griffes et la crête de piquants qui court de la tête jusqu'au bout de la queue. Une pièce pleine de détails, crochetée et assemblée à la main."},
   {id:"bouc",cat:"peluches",name:"Petit Bouc",sub:"Peluche au crochet",mode:"stock",stock:1,price:29,draft:false,weight:200,dims:[28,22,12],care:"peluche",
    photos:["img/bouc.jpg"],
    desc:"Un petit bouc aux grandes oreilles et aux cornes blanches, en salopette vert olive à boutons, avec un petit foulard noué au cou. Une bouille de ferme pleine de tendresse."},
@@ -579,6 +579,12 @@ const PRODUCTS=[
   {id:"bois",cat:"reves",name:"Attrape-rêves Sous-bois",sub:"Ø 50 cm · cercle de liane, dentelle blanche, plumes brunes",mode:"stock",stock:1,price:65,draft:false,fair:{mat:8,h:6},weight:400,dims:[56,56,8],size:"Ø 50 cm (cercle)",care:"reve",
    photos:["img/attrape-reves-bois.jpg", "img/attrape-reves-bois-detail.jpg", "img/attrape-reves-bois-plumes.jpg"],
    desc:"Une dentelle blanche tendue dans un cercle de liane tressée, des plumes brunes, des rubans d'organza chocolat et des perles blanches : un attrape-rêves aux tons chauds et naturels."},
+  {id:"surmesure",cat:"reves",name:"Attrape-rêves personnalisé",sub:"Composez-le couleur par couleur",mode:"custom",conf:[10,14],price:45,weight:200,dims:[32,26,6],
+   art:{k:"dc"},bg:"#EDE0D2",care:"reve",
+   desc:"Choisissez la taille, la couleur du cercle, des plumes et jusqu'à trois rubans. Fabienne le réalise pour vous et vous envoie une photo avant l'expédition."}
+];
+/* Vêtements retirés du site (à remettre un par un dans PRODUCTS, prix à valider) */
+const VETEMENTS_ARCHIVE=[
   {id:"ensemble",cat:"vetements",name:"Ensemble à franges",sub:"Taille L · Haut et jupe au crochet",mode:"stock",stock:1,price:59,draft:true,weight:300,dims:[32, 26, 5],size:"Taille L",care:"vetement",
    photos:["img/ensemble.jpg"],
    desc:"Un ensemble au crochet à franges, léger et bohème, réalisé entièrement à la main."},
@@ -608,35 +614,32 @@ const PRODUCTS=[
    desc:"Un gilet kaki aux côtes marquées, fermé par de grands boutons, chaud et structuré."},
   {id:"debardeur",cat:"vetements",name:"Débardeur popcorn écru",sub:"Taille L · Débardeur au crochet, point relief",mode:"stock",stock:1,price:39,draft:true,weight:200,dims:[30, 25, 4],size:"Taille L",care:"vetement",
    photos:["img/debardeur.jpg"],
-   desc:"Un débardeur écru au point « popcorn » en relief, à porter seul ou sur une chemise."},
-  {id:"surmesure",cat:"reves",name:"Attrape-rêves personnalisé",sub:"Composez-le couleur par couleur",mode:"custom",conf:[10,14],price:45,weight:200,dims:[32,26,6],
-   art:{k:"dc"},bg:"#EDE0D2",care:"reve",
-   desc:"Choisissez la taille, la couleur du cercle, des plumes et jusqu'à trois rubans. Fabienne le réalise pour vous et vous envoie une photo avant l'expédition."}
+   desc:"Un débardeur écru au point « popcorn » en relief, à porter seul ou sur une chemise."}
 ];
 const MATIERES={peluches:"Fil 100 % acrylique, rembourrage 100 % polyester",noel:"Fil 100 % acrylique, rembourrage 100 % polyester",vetements:"100 % acrylique",reves:"Fil de coton, cercle, plumes, rubans, perles"};
-const CATS={all:"Tout",peluches:"Peluches & doudous",noel:"Noël",reves:"Attrape-rêves",vetements:"Vêtements"};
+const CATS={all:"Tout",peluches:"Peluches & doudous",noel:"Noël",reves:"Attrape-rêves"};
 const MODES={stock:"Prêt à l'envoi",order:"Fait à la commande",custom:"Sur-mesure"};
 
 const REVIEWS=[
   {n:"Camille",city:"Lyon",p:"lutin",s:5,d:"septembre 2026",t:"Le lutin est encore plus beau en vrai. Le petit mot écrit à la main m'a beaucoup touchée, toute la famille a craqué."},
   {n:"Sophie",city:"Nantes",p:"surmesure",s:5,d:"août 2026",t:"J'ai composé un attrape-rêves au cercle blanc et aux plumes sauge pour la chambre de ma fille. Fabienne m'a envoyé une photo avant l'envoi, c'était exactement ce que j'imaginais."},
-  {n:"Marc",city:"Toulouse",p:"gilet-kaki",s:5,d:"juillet 2026",t:"Gilet très chaud et bien fini, je le porte tout le temps. On sent le travail derrière chaque maille."},
+  {n:"Marc",city:"Toulouse",p:"dragon",s:5,d:"juillet 2026",t:"Le dragon est impressionnant de détails, mon fils ne le lâche plus. On sent le travail derrière chaque maille."},
   {n:"Inès",city:"Bordeaux",p:"hippo-creme",s:4,d:"juin 2026",t:"Doudou adorable, livré dans les délais annoncés. J'en reprendrai un pour la petite sœur."},
   {n:"Julie",city:"Lille",p:"mandala-dore",s:5,d:"mai 2026",t:"Emballage magnifique, papier de soie et ficelle. Le mandala est superbe au-dessus du lit."},
-  {n:"Aurélie",city:"Rennes",p:"pull-ecru",s:5,d:"avril 2026",t:"Mon pull ne me quitte plus. Merci pour les conseils d'entretien glissés dans le colis !"}
+  {n:"Aurélie",city:"Rennes",p:"casse-rouge",s:5,d:"avril 2026",t:"Notre casse-noisette trône dans l'entrée à chaque Noël. Merci pour les conseils d'entretien glissés dans le colis !"}
 ];
 const HOMES=[
   {p:"mandala-dore",who:"Chez Julie",where:"Au-dessus du lit, Lille"},
   {p:"lutin",who:"Chez Camille",where:"Au pied du sapin, Lyon"},
-  {p:"gilet-kaki",who:"Chez Marc",where:"Toulouse"},
+  {p:"dragon",who:"Chez Marc",where:"Chambre d'enfant, Toulouse"},
   {p:"nuit-marine",who:"Chez Sophie",where:"Salon, Nantes"},
   {p:"hippo-creme",who:"Chez Inès",where:"Chambre de bébé, Bordeaux"},
-  {p:"pull-ecru",who:"Chez Aurélie",where:"Rennes"}
+  {p:"casse-rouge",who:"Chez Aurélie",where:"Entrée, Rennes"}
 ];
 const FEED=[
   {net:"instagram",p:"nuit-marine",v:1,cap:"La dentelle du centre, maille après maille"},
   {net:"tiktok",p:"lutin",v:1,cap:"Le visage du lutin, brodé à la main"},
-  {net:"instagram",p:"gilet-fleuri",v:0,cap:"Une à une, les fleurs du gilet"},
+  {net:"instagram",p:"abeille",v:0,cap:"Les ailes de l'abeille, une à une"},
   {net:"tiktok",p:"casse-or",v:1,cap:"Les galons dorés du casse-noisette"},
   {net:"instagram",p:"chien",v:0,cap:"Biscuit est prêt à partir"},
   {net:"tiktok",p:"ciel-ete",v:2,cap:"Comment je choisis mes plumes"}
@@ -829,20 +832,21 @@ const lineOf=(p,qty,custom)=>{
 
 /* ---------- shared fragments ---------- */
 function modePill(p){
+  if(p.sold)return `<span class="pill sold">Vendue · refaisable sur commande</span>`;
   if(p.mode==="stock")return p.stock<=1?`<span class="pill low">Pièce unique · prête à l'envoi</span>`:`<span class="pill stock">Prêt à l'envoi · ${p.stock} en stock</span>`;
   if(p.mode==="order")return `<span class="pill order">Fait à la commande · ${p.conf[0]} à ${p.conf[1]} j</span>`;
   return `<span class="pill custom">Sur-mesure · ${p.conf[0]} à ${p.conf[1]} j</span>`;
 }
 function card(p){
   const price=p.draft?`<span class="price">${eur(p.price)} <small>prix provisoire</small></span>`:p.mode==="custom"?`<span class="price"><small>à partir de </small>${eur(p.price)}</span>`:`<span class="price">${eur(p.price)}</span>`;
-  const btn=p.mode==="custom"?`<button class="btn btn-soft" data-go="product" data-id="${p.id}">Personnaliser</button>`
+  const btn=p.sold?`<button class="btn btn-soft" data-go="custom" data-preset="Peluche personnalisée" data-ref="${p.id}">La commander</button>`:p.mode==="custom"?`<button class="btn btn-soft" data-go="product" data-id="${p.id}">Personnaliser</button>`
     :`<button class="add-mini" data-add="${p.id}" aria-label="Ajouter ${esc(p.name)} au panier">${ico("plus")}</button>`;
   return `<article class="card"><button class="card-media" data-go="product" data-id="${p.id}" aria-label="Voir ${esc(p.name)}">${art(p)}</button>
   <div class="card-body">${modePill(p)}<h3><button data-go="product" data-id="${p.id}">${esc(p.name)}</button></h3><p class="muted small">${esc(p.sub)}</p><div class="card-foot">${price}${btn}</div></div></article>`;
 }
 const REASSURE=[
   {i:"flag",t:"Fait main en France",s:"Dans notre atelier, pièce par pièce"},
-  {i:"leaf",t:"Matières de qualité",s:"Coton bio, lin, laines sélectionnées avec soin"},
+  {i:"leaf",t:"Matières choisies",s:"Fil certifié OEKO-TEX® pour les peluches et Noël"},
   {i:"package",t:"Emballage soigné & suivi",s:"Papier de soie, numéro de suivi par e-mail"},
   {i:"chat",t:"Lien direct avec la créatrice",s:"Une question ? Fabienne vous répond elle-même"}];
 const reassureHTML=()=>REASSURE.map(r=>`<div><span class="badge-ico">${r.i==="flag"?'<span class="flag" aria-hidden="true"><i></i><i></i><i></i></span>':ico(r.i)}</span><strong>${r.t}</strong><span>${r.s}</span></div>`).join("");
@@ -881,7 +885,7 @@ V.home=()=>`
   <div class="hero-text">
     <span class="eyebrow">Atelier de crochet & tissage</span>
     <h1>Créations artisanales en crochet &amp; fil <em>faites avec amour</em></h1>
-    <p class="lead">Peluches douces, vêtements au crochet, attrape-rêves et décorations de Noël, imaginés et réalisés à la main par Fabienne dans son atelier. Chaque pièce est unique, chaque colis part avec un mot.</p>
+    <p class="lead">Peluches douces, attrape-rêves et décorations de Noël, imaginés et réalisés à la main par Fabienne. Chaque pièce est unique, chaque colis est préparé avec soin.</p>
     <div class="ctas"><button class="btn btn-primary" data-go="shop">Découvrir la boutique ${ico("arrow")}</button><button class="btn btn-ghost" data-go="product" data-id="surmesure">Créer mon attrape-rêves</button></div>
   </div>
   <div class="hero-art"><div class="frame" id="hero-frame">${heroArt()}</div><div class="note"><span class="hand">« Chaque nœud est fait à la main, avec patience. »</span></div></div>
@@ -916,7 +920,7 @@ V.home=()=>`
   <div class="about-text">
     <span class="eyebrow">La créatrice</span>
     <h2>Bonjour, moi c'est Fabienne</h2>
-    <p>J'ai appris le crochet sur les genoux de ma grand-mère, avec une pelote trop grosse pour mes mains. Des années plus tard, le fil ne m'a jamais quittée : il m'accompagne le soir, le week-end, et aujourd'hui tous les jours dans mon petit atelier.</p>
+    <p>Je fais du crochet depuis plusieurs années. J'ai appris toute seule, maille après maille, et le fil ne m'a plus quittée : il m'accompagne le soir et le week-end.</p>
     <p>Je choisis chaque matière moi-même, je tisse et je crochète chaque pièce une par une. Rien n'est fabriqué en série : quand vous commandez, c'est à moi que vous parlez, et c'est moi qui prépare votre colis.</p>
     <p class="hand">Merci de faire vivre l'artisanat avec moi.</p>
     <span class="sig">Fabienne Cerqueira</span>
@@ -929,7 +933,7 @@ V.home=()=>`
   <div class="gallery" style="margin-top:20px">${galleryHTML(HOMES.slice(0,4))}</div>
 </div></section>
 <section class="band alt"><div class="wrap">
-  <div class="sec-head"><div><span class="eyebrow">Instagram & TikTok</span><h2>Les coulisses de l'atelier</h2><p class="muted">Tutos, nouveautés et pièces en cours, presque tous les jours.</p></div>
+  <div class="sec-head"><div><span class="eyebrow">Instagram & TikTok</span><h2>Les coulisses de l'atelier</h2><p class="muted">Bientôt : nouveautés et pièces en cours, en photos et en vidéos.</p></div>
   <div class="social-links"><a class="btn btn-ghost" href="https://www.instagram.com/" target="_blank" rel="noopener">${ico("instagram")}Suivre sur Instagram</a><a class="btn btn-ghost" href="https://www.tiktok.com/" target="_blank" rel="noopener">${ico("tiktok")}Suivre sur TikTok</a></div></div>
   <div class="feed">${feedHTML()}</div>
 </div></section>`;
@@ -944,7 +948,7 @@ function portraitArt(){
   <path d="M30 222 L150 46" stroke="#B98B5E" stroke-width="7" stroke-linecap="round"/><path d="M150 46 q8 -10 2 -16" fill="none" stroke="#B98B5E" stroke-width="7" stroke-linecap="round"/>
   <path d="M152 186 C172 196 178 216 168 236" fill="none" stroke="#A84C38" stroke-width="3"/></svg>`;
 }
-const FEATURED=["lutin","casse-or","nuit-marine","gilet-fleuri","chien","ciel-ete","pull-ecru","monstre"];
+const FEATURED=["lutin","casse-or","nuit-marine","dragon","chien","ciel-ete","abeille","monstre"];
 function homeGrid(){
   const list=S.filter==="all"?FEATURED.map(id=>PRODUCTS.find(p=>p.id===id)):PRODUCTS.filter(p=>p.cat===S.filter&&p.mode!=="custom").slice(0,8);
   const n=PRODUCTS.filter(p=>p.mode!=="custom"&&(S.filter==="all"||p.cat===S.filter)).length;
@@ -988,10 +992,13 @@ V.product=()=>{
           <div class="giftcard" id="gift-preview">${esc(S.giftMsg)||"Votre mot apparaîtra ici…"}<small>— écrit par Fabienne</small></div>
         </div>
       </div>
+      ${p.sold?`<p class="callout">Cette pièce a déjà trouvé sa maison. Fabienne peut la refaire sur commande, avec les petites variations naturelles du fait main.</p>
+      <div class="buy-row"><button class="btn btn-primary" data-go="custom" data-preset="Peluche personnalisée" data-ref="${p.id}">Demander à la refaire ${ico("arrow")}</button></div>`:`
+      ${p.mode==="stock"&&p.stock<=1?`<p class="muted small">Pièce unique : si elle trouve preneur, Fabienne peut la refaire sur commande.</p>`:""}
       <div class="buy-row">
         <div class="qty" role="group" aria-label="Quantité"><button data-act="pd-dec" aria-label="Diminuer">${ico("minus")}</button><output id="pd-qty">${S.pdQty}</output><button data-act="pd-inc" aria-label="Augmenter">${ico("plus")}</button></div>
         <button class="btn btn-primary" data-act="pd-add">${ico("cart")}${isC?"Ajouter ma création au panier":p.mode==="order"?"Commander ce modèle":"Ajouter au panier"}</button>
-      </div>
+      </div>`}
       <div class="panel" id="pd-ship">${shipPanel(p)}</div>
       <div>
         <div class="tabs" role="tablist">${[["desc","Détails"],["care","Carnet de soins"],["ship","Livraison"]].map(([k,v])=>`<button role="tab" data-act="tab" data-v="${k}" aria-selected="${S.pdTab===k}">${v}</button>`).join("")}</div>
@@ -1015,7 +1022,7 @@ function shipPanel(p){
   const q=quote(lines,S.carrier,S.gift),d=delay(lines);
   return `<h4>${ico("truck")}Frais de port et délai, France métropolitaine</h4>
   ${carrierSeg()}
-  <div class="ship-out"><span>Colis estimé : ${g2kg(q.w)} · ${(q.vol/1000).toLocaleString("fr-FR",{maximumFractionDigits:1})} L<br><span class="muted small">${q.fmt.label} (${q.fmt.n}) · tranche ${tierLabel(q.tier)}</span></span><span class="big">${eur(q.price)}</span></div>
+  <div class="ship-out"><span>Frais de port</span><span class="big">${eur(q.price)}</span></div>
   ${timelineHTML(d)}`;
 }
 function carrierSeg(){
@@ -1024,9 +1031,10 @@ function carrierSeg(){
 function timelineHTML(d){
   return `<div class="timeline">${d.made?`<div class="t1">Confection<span>${d.cmin} à ${d.cmax} j</span></div>`:`<div class="t1">Préparation<span>1 à 2 j</span></div>`}<div class="t2">Expédition<span>2 à 4 j</span></div><div class="t3">Livraison estimée<span>entre le ${fdate(d.from)} et le ${fdate(d.to)}</span></div></div>`;
 }
-function careHTML(type){
+function careHTML(type,p){
+  const EYES=p&&p.eyes==="crochet"?["baby","Yeux crochetés","Aucune pièce rapportée sur le visage"]:["baby","Yeux de sécurité","Ne convient pas aux enfants de moins de 36 mois"];
   const C={
-    peluche:[["wash","Lavage main à 30 °C","Savon doux, sans frotter"],["flat","Séchage à plat","Presser dans une serviette, ne pas essorer"],["sun","À l'abri du soleil","Les couleurs restent vives plus longtemps"],["baby","Sans petites pièces","Yeux brodés, dès la naissance"]],
+    peluche:[["wash","Lavage main à 30 °C","Savon doux, sans frotter"],["flat","Séchage à plat","Presser dans une serviette, ne pas essorer"],["sun","À l'abri du soleil","Les couleurs restent vives plus longtemps"],EYES],
     sac:[["wash","Lavage main à 30 °C","Ou détachage local à l'eau savonneuse"],["flat","Séchage à plat","Remettre en forme encore humide"],["iron","Pas de sèche-linge","La fibre naturelle se rétracterait"],["load","Charge raisonnable","Jusqu'à 5 kg pour garder les anses"]],
     vetement:[["wash","Lavage main à 30 °C","Ou programme laine, en filet"],["flat","Séchage à plat","Remettre en forme encore humide"],["iron","Pas de sèche-linge","La maille se déformerait"],["load","Ranger plié","Sur un cintre, la maille s'allonge"]],
     poupee:[["wash","Lavage main à 30 °C","Savon doux, sans frotter"],["flat","Séchage à plat","Presser dans une serviette, ne pas essorer"],["sun","À l'abri du soleil","Les couleurs restent vives plus longtemps"],["dust","Dépoussiérage doux","Une brosse souple entre deux saisons"]],
@@ -1046,8 +1054,8 @@ function careHTML(type){
 }
 function tabHTML(p){
   const z=p.mode==="custom"?SIZES[S.custom.size]:null;
-  if(S.pdTab==="care")return careHTML(p.care);
-  if(S.pdTab==="ship")return `<p>Envoi en France métropolitaine. Les frais sont calculés selon le <b>poids</b> du colis (tranche) et son <b>volume</b> (format). Emballage et calage comptent pour 100 g.</p>
+  if(S.pdTab==="care")return careHTML(p.care,p);
+  if(S.pdTab==="ship")return `<p>Envoi en France métropolitaine. Les frais sont calculés selon le <b>poids</b> du colis. Emballage et calage comptent pour 100 g.</p>
   <div class="table-wrap"><table><thead><tr><th>Tranche de poids</th><th class="num">Mondial Relay</th><th class="num">Colissimo</th></tr></thead><tbody>
   ${["Jusqu'à 500 g","500 g – 1 kg","1 – 2 kg","2 – 5 kg"].map((t,i)=>{const mr=[4.15,5.99,7.99,11.99][i],co=[7.59,9.59,10.95,16.85][i];return `<tr><td>${t}</td><td class="num">${eur(mr)}</td><td class="num">${eur(co)}</td></tr>`}).join("")}
   </tbody></table></div>
@@ -1060,9 +1068,9 @@ V.custom=()=>`
 <section class="band" style="padding-top:40px"><div class="wrap two-col">
   <div style="display:grid;gap:24px">
     <div style="display:grid;gap:10px"><span class="eyebrow">Projets spéciaux · sur-mesure total</span><h1 style="font-size:clamp(1.9rem,4vw,2.8rem)">Racontez-moi votre projet</h1>
-    <p class="lead">Un attrape-rêves géant pour un mariage, la peluche du doudou perdu, un sac aux couleurs d'une association… Décrivez votre idée, je vous réponds sous 48 h avec un devis.</p></div>
+    <p class="lead">Un attrape-rêves géant pour un mariage, la peluche du doudou perdu, une décoration de Noël aux couleurs de la famille… Décrivez votre idée, je vous réponds sous 48 h avec un devis.</p></div>
     <form id="custom-form" novalidate class="form-grid">
-      <div class="field"><label for="cf-type">Type de création</label><select id="cf-type"><option>Attrape-rêves</option><option>Peluche personnalisée</option><option>Sac ou pochette</option><option>Décoration de mariage / événement</option><option>Autre</option></select></div>
+      <div class="field"><label for="cf-type">Type de création</label><select id="cf-type"><option>Attrape-rêves</option><option>Peluche personnalisée</option><option>Décoration de mariage / événement</option><option>Autre</option></select></div>
       <div class="field"><label for="cf-occ">Occasion</label><select id="cf-occ"><option>Naissance</option><option>Mariage</option><option>Anniversaire</option><option>Noël</option><option>Pour moi</option><option>Autre</option></select></div>
       <div class="field"><label for="cf-date">Date souhaitée</label><input type="date" id="cf-date"><span class="hint">Comptez au moins 3 semaines pour un projet spécial.</span></div>
       <div class="field"><label for="cf-budget">Budget indicatif</label><select id="cf-budget"><option>Moins de 50 €</option><option selected>50 à 100 €</option><option>100 à 200 €</option><option>Plus de 200 €</option><option>Je ne sais pas encore</option></select></div>
@@ -1115,6 +1123,7 @@ V.reviews=()=>{
 function cartLines(){return S.cart.map(it=>{const p=PRODUCTS.find(x=>x.id===it.id);return {...lineOf(p,it.qty,it.custom),it,p,price:it.custom?customPrice(it.custom):p.price}})}
 const cartCount=()=>S.cart.reduce((a,i)=>a+i.qty,0);
 function addToCart(p,qty){
+  if(p.sold){toast("Cette pièce est vendue : demandez à Fabienne de la refaire");return}
   const custom=p.mode==="custom"?JSON.parse(JSON.stringify(S.custom)):null;
   const key=p.id+(custom?JSON.stringify(custom):"");
   const ex=S.cart.find(i=>i.key===key);
@@ -1134,7 +1143,7 @@ function renderDrawer(){
     <button class="rm" data-act="rm" data-key="${esc(l.it.key)}">Retirer</button></div></div>`}).join("")}
   <div class="panel"><label class="check"><input type="checkbox" id="gift-cart" data-bind="gift" ${S.gift?"checked":""}><span><b>Emballage cadeau + mot doux écrit à la main</b> <span class="muted">+ 3,90 €</span></span></label>
   <div ${S.gift?"":"hidden"} id="gift-cart-box"><label for="gift-msg-cart" class="small"><b>Votre message</b></label><textarea id="gift-msg-cart" data-bind="giftMsg" maxlength="220" placeholder="Votre mot pour la personne qui recevra le colis">${esc(S.giftMsg)}</textarea></div></div>
-  <div class="panel"><h4>${ico("truck")}Livraison</h4>${carrierSeg()}<span class="small muted">${g2kg(q.w)} · ${q.fmt.label} · tranche ${tierLabel(q.tier)}</span>${timelineHTML(d)}</div>
+  <div class="panel"><h4>${ico("truck")}Livraison</h4>${carrierSeg()}${timelineHTML(d)}</div>
   <dl class="kv" id="cart-totals"><dt>Sous-total</dt><dd>${eur(sub)}</dd>${gift?`<dt>Emballage cadeau</dt><dd>${eur(gift)}</dd>`:""}<dt>Livraison ${RATES[S.carrier].name}</dt><dd>${eur(q.price)}</dd><dt class="tot">Total</dt><dd class="tot">${eur(sub+gift+q.price)}</dd></dl>`;
 }
 function openDrawer(){
@@ -1150,7 +1159,7 @@ function modal(html){$("#layer").innerHTML=`<div class="overlay" data-act="close
 const LEGAL={
   mentions:`<h3>Mentions légales</h3><p class="muted">À compléter avant la mise en ligne :</p><ul><li>Nom et prénom : Fabienne Cerqueira, entrepreneure individuelle</li><li>Numéro SIRET et inscription au Registre national des entreprises (artisan)</li><li>Adresse de l'atelier, e-mail et téléphone de contact</li><li>Mention « TVA non applicable, art. 293 B du CGI » si franchise en base</li><li>Hébergeur du site : nom, adresse, téléphone</li><li>Médiateur de la consommation choisi</li></ul>`,
   cgv:`<h3>Conditions générales de vente</h3><ul><li>Prix en euros, TVA non applicable (franchise en base)</li><li>Droit de rétractation de 14 jours pour les articles en stock et sur modèle</li><li>Pas de droit de rétractation pour les créations personnalisées (art. L221-28 3° du Code de la consommation)</li><li>Projets spéciaux : acompte de 30 % à la validation du devis</li><li>Peluches : conformité à la directive jouets (marquage CE, norme EN 71) avant la vente</li></ul>`,
-  livraison:`<h3>Livraison &amp; retours</h3><ul><li>France métropolitaine, Mondial Relay (point relais) ou Colissimo (domicile)</li><li>Frais calculés selon le poids et le volume du colis</li><li>Délai = temps de confection (si fait à la commande) + 2 à 4 jours d'acheminement</li><li>Numéro de suivi envoyé par e-mail à l'expédition</li><li>Retour possible sous 14 jours (hors sur-mesure), frais de retour à la charge du client</li></ul>`,
+  livraison:`<h3>Livraison &amp; retours</h3><ul><li>France métropolitaine, Mondial Relay (point relais) ou Colissimo (domicile)</li><li>Frais calculés selon le poids du colis</li><li>Délai = temps de confection (si fait à la commande) + 2 à 4 jours d'acheminement</li><li>Numéro de suivi envoyé par e-mail à l'expédition</li><li>Retour possible sous 14 jours (hors sur-mesure), frais de retour à la charge du client</li></ul>`,
   rgpd:`<h3>Confidentialité</h3><p>Les données saisies (nom, e-mail, adresse) servent uniquement au traitement des commandes et à la lettre de l'atelier si vous vous y inscrivez. Elles ne sont jamais revendues. Vous pouvez demander leur suppression à tout moment.</p>`
 };
 
@@ -1209,7 +1218,7 @@ const ACT={
 };
 document.addEventListener("click",e=>{
   const t=e.target.closest("[data-go],[data-act],[data-add]");if(!t)return;
-  if(t.dataset.go){e.preventDefault();S.preset=t.dataset.preset||null;go(t.dataset.go,t.dataset.id,t.dataset.cat,t.dataset.mode);return}
+  if(t.dataset.go){e.preventDefault();S.preset=t.dataset.preset||null;S.ref=t.dataset.ref||null;go(t.dataset.go,t.dataset.id,t.dataset.cat,t.dataset.mode);return}
   if(t.dataset.add){addToCart(PRODUCTS.find(x=>x.id===t.dataset.add),1);return}
   const f=ACT[t.dataset.act];if(f)f(t,e);
 });
@@ -1223,7 +1232,7 @@ const BIND={
 ["input","change"].forEach(ev=>document.addEventListener(ev,e=>{const b=e.target.dataset&&e.target.dataset.bind;if(!b)return;if(b==="giftMsg"&&ev==="change")return;if((b==="gift"||b==="beads")&&ev==="input")return;BIND[b](e.target)}));
 
 function bindCustomForm(){
-  if(S.preset){$("#cf-type").value=S.preset;$("#cf-desc").placeholder="Ex. : le renne de Noël avec sa sacoche rouge, environ 25 cm, pour un enfant de 3 ans…"}
+  if(S.preset){$("#cf-type").value=S.preset;if(S.ref){const r=PRODUCTS.find(x=>x.id===S.ref);if(r)$("#cf-desc").value=`Je souhaite le modèle « ${r.name} » refait sur commande.`}$("#cf-desc").placeholder="Ex. : le renne de Noël avec sa sacoche rouge, environ 25 cm, pour un enfant de 3 ans…"}
   const file=$("#cf-file"),drop=$("#drop");
   const show=f=>{if(!f||!f.type.startsWith("image/"))return;const r=new FileReader();r.onload=()=>{const img=$("#drop-img");img.src=r.result;img.hidden=false;$("#drop-text").innerHTML=`<b>${esc(f.name)}</b><br><span class="small muted">Cliquez pour changer d'image</span>`};r.readAsDataURL(f)};
   file.addEventListener("change",()=>show(file.files[0]));

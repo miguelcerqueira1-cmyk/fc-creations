@@ -3,7 +3,7 @@
 À lire en premier à chaque reprise. À mettre à jour à chaque avancée.
 
 ## 1. Objectif
-Ouvrir la boutique en ligne **début 2027**. Activité passion de Fabienne (elle est salariée à
+Ouvrir la boutique en ligne **en janvier 2027** (donc pas de date limite de Noël sur le site). Livraison **France métropolitaine uniquement** pour l'instant. Activité passion de Fabienne (elle est salariée à
 côté) : prix accessibles qui rentabilisent ses créations, sans viser un salaire pour l'instant.
 
 ## 2. Ce qui est en ligne (site maquette)
@@ -17,8 +17,12 @@ côté) : prix accessibles qui rentabilisent ses créations, sans viser un salai
   modèle / sur-mesure), aperçu du configurateur, présentation de Fabienne (photo du logo sur
   toile), avis et galerie « Chez vous » (EXEMPLES, signalés comme tels), fil Instagram/TikTok
   (exemples), encart « Envie d'un autre doudou ? » (modèles sur commande → formulaire).
-- **Boutique** : filtres par catégorie (Peluches & doudous, Noël, Attrape-rêves, Vêtements) et
-  par mode d'achat.
+- **Boutique** : filtres par catégorie (Peluches & doudous, Noël, Attrape-rêves) et par mode
+  d'achat.
+- **Statut « vendue »** : mettre `sold:true` sur une création → pastille « Vendue · refaisable sur
+  commande », plus d'ajout au panier, bouton « Demander à la refaire » (formulaire pré-rempli).
+  Pour l'instant rien n'est vendu. Les pièces uniques affichent « si elle trouve preneur, Fabienne
+  peut la refaire sur commande ».
 - **Fiche produit** : galerie de photos (miniatures), badge stock, prix, phrase « crochetée à la
   main… », emballage cadeau + mot manuscrit (+ 3,90 €, aperçu de la carte), quantité, frais de
   port (Mondial Relay / Colissimo au poids) et date de livraison estimée, onglets Détails
@@ -35,15 +39,17 @@ côté) : prix accessibles qui rentabilisent ses créations, sans viser un salai
 - Pied de page : newsletter (non enregistrée), liens, réassurance, mentions légales en liste à
   compléter.
 - Retirés à la demande : page/onglet « Prix juste » (détail matières/temps), dessins d'exemple,
-  pantin (Pinocchio), peluche tachetée (Marsupilami), petit chat gris (sera refait).
+  pantin (Pinocchio), peluche tachetée (Marsupilami), petit chat gris (sera refait),
+  **tous les vêtements** (30/11/2026 : rangés dans `VETEMENTS_ARCHIVE` dans `index.html`, avec
+  photos et textes ; l'utilisateur dira lesquels remettre), « Sac ou pochette » du formulaire.
 
-### Catalogue (45 fiches) — prix validés sauf vêtements
+### Catalogue (33 créations + attrape-rêves personnalisé) — prix validés
 | Catégorie | Créations et prix |
 |---|---|
 | Noël | Lutin 40 cm 39 € · Lutine 38 cm 39 € · Casse-noisette Soldat rouge 54 cm 59 € · Casse-noisette Boutons d'or 70 cm 79 € · Gnome des neiges 60 cm 59 € · Gnome des bois 60 cm 59 € |
 | Peluches | Baleines jaune / rose 7 cm 12 € · Chien, Tortue des mers, Pieuvre, Grenouille (10–15 cm) 22 € · Petit Bouc 29 € · Tortue Exploratrice 35 € · Lapin, Loup, Monstre, Épouvantail, Hippopotames ×2, Lion, Vache, Éléphant, Loutre 39 € · Gorille, Petit Voyageur 45 € · Dragon des Neiges 49 € · Abeille 50 cm 59 € |
 | Attrape-rêves | Nuit marine, Mandala doré, Mandala Lune blanche, Sous-bois (Ø 50 cm) 65 € · triple Ciel d'été (20/15/10 cm) 49 € · personnalisé 29–45 € |
-| Vêtements (taille L) | Ensemble à franges, Poncho, Pull Bleuet, Pull écru, 5 gilets, Débardeur : **prix provisoires 39–75 €** |
+| Vêtements | **retirés du site** (archivés : ensemble à franges, poncho, 2 pulls, 5 gilets, débardeur ; anciens prix provisoires 39–75 €) |
 
 Grille de prix validée (peluches, temps « devant la télé ») : mini 12 € · petites 22 € ·
 moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières très peu chères (laine
@@ -54,6 +60,11 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
 - Matières affichées : peluches et Noël « Fil 100 % acrylique, rembourrage 100 % polyester » +
   « Fil certifié OEKO-TEX® Standard 100 » (laine Zeeman, toutes les pelotes identiques) ;
   vêtements « 100 % acrylique » ; attrape-rêves « Fil de coton, cercle, plumes, rubans, perles ».
+- Yeux des peluches : **crochetés** pour l'abeille, l'épouvantail, le dragon, la grenouille et la
+  pieuvre (champ `eyes:"crochet"`) ; les autres peluches = yeux de sécurité → carnet de soins
+  « Ne convient pas aux enfants de moins de 36 mois » (mention prudente, à revoir avec l'EN 71).
+- Présentation de Fabienne : fait du crochet depuis plusieurs années, **a appris seule**, le soir et
+  le week-end. Pas encore de vidéos Instagram / TikTok (projet).
 - Frais de port : tarifs publics 2026 au poids (Mondial Relay 4,15 € ≤ 500 g, 5,99 € ≤ 1 kg ;
   Colissimo 7,59 € / 9,59 €), emballage compté 100 g, pas de supplément de volume.
 - Paiement envisagé : **site actuel + liens de paiement Stripe** (0 € / mois) ; Shopify possible
@@ -79,7 +90,11 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
 1. **Tailles exactes** à recevoir : gorille, petit voyageur, lion, vache, tortue exploratrice,
    éléphant, loutre, dragon, bouc → ajouter `size`, réajuster les prix si besoin (dragon : 49 € ou
    59 € selon le temps réel).
-2. **Prix des vêtements** (temps : une soirée / quelques soirées / 1–2 semaines).
+2. **Vêtements** : dire lesquels remettre (depuis `VETEMENTS_ARCHIVE`) et leur prix.
+   En attente aussi : perles « bois d'olivier », réponse « sous 48 h » et acompte de 30 % du
+   formulaire sur-mesure (à confirmer) ; bouton « Voir les modèles » (fait à la commande) qui
+   mène à une page vide tant qu'aucun modèle n'est dans ce mode ; texte du panier « Paiement
+   sécurisé par carte » et fenêtre de commande à revoir quand le paiement sera choisi.
 3. Liens **Instagram et TikTok** + e-mail de contact (site, cartes, autocollants).
 4. Choisir **Stripe ou Shopify** ; réserver le **nom de domaine** (fc-creations.fr).
 5. À réception du SIRET : Bourso Business, URSSAF, assurance RC Pro, **médiateur de la
@@ -95,10 +110,8 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
 - Formulaires (sur-mesure, avis, newsletter) : affichage seulement, rien n'est envoyé.
 - Liens Instagram / TikTok génériques (instagram.com, tiktok.com).
 - Avis, galerie « Chez vous » et fil social = contenus d'exemple.
-- Gilet kaki (fil jaune) et débardeur (traces grises) : défauts visibles sur les photos.
+- Gilet kaki (fil jaune) et débardeur (traces grises) : défauts visibles sur les photos (si remis).
 - Poids des colis estimés : à peser pour de vrai.
-- Toutes les créations sont en « pièce unique, prête à l'envoi » : préciser lesquelles sont
-  vendues / à refaire sur commande.
 - Fichiers d'impression (autocollants Ø 5 cm, carte merci A6 recto/verso, carte de soins A6)
   générés dans une ancienne session et non gardés dans le dépôt : à régénérer (code dans
   `logoFull()` + charte) quand les @ Instagram/TikTok et l'e-mail seront connus.
