@@ -1003,6 +1003,7 @@ V.product=()=>{
       ${p.sold?`<p class="callout">Cette pièce a déjà trouvé sa maison. Fabienne peut la refaire sur commande, avec les petites variations naturelles du fait main.</p>
       <div class="buy-row"><button class="btn btn-primary" data-go="custom" data-preset="Peluche personnalisée" data-ref="${p.id}">Demander à la refaire ${ico("arrow")}</button></div>`:`
       ${p.mode==="stock"&&p.stock<=1?`<p class="muted small">Pièce unique : si elle trouve preneur, Fabienne peut la refaire sur commande.</p>`:""}
+      ${["peluches","reves"].includes(p.cat)?`<div class="callout" style="display:grid;gap:6px"><span><b>Toutes les couleurs sont modifiables.</b> Sur demande, Fabienne réalise ce modèle dans les couleurs de votre choix.</span><button class="link-btn" style="justify-self:start" data-go="custom" data-preset="${p.cat==="reves"?"Attrape-rêves":"Peluche personnalisée"}" data-ref="${p.id}" data-color="1">Demander d'autres couleurs</button></div>`:""}
       <div class="buy-row">
         <div class="qty" role="group" aria-label="Quantité"><button data-act="pd-dec" aria-label="Diminuer">${ico("minus")}</button><output id="pd-qty">${S.pdQty}</output><button data-act="pd-inc" aria-label="Augmenter">${ico("plus")}</button></div>
         <button class="btn btn-primary" data-act="pd-add">${ico("cart")}${isC?"Ajouter ma création au panier":p.mode==="order"?"Commander ce modèle":"Ajouter au panier"}</button>
@@ -1226,7 +1227,7 @@ const ACT={
 };
 document.addEventListener("click",e=>{
   const t=e.target.closest("[data-go],[data-act],[data-add]");if(!t)return;
-  if(t.dataset.go){e.preventDefault();S.preset=t.dataset.preset||null;S.ref=t.dataset.ref||null;go(t.dataset.go,t.dataset.id,t.dataset.cat,t.dataset.mode);return}
+  if(t.dataset.go){e.preventDefault();S.preset=t.dataset.preset||null;S.ref=t.dataset.ref||null;S.refColor=!!t.dataset.color;go(t.dataset.go,t.dataset.id,t.dataset.cat,t.dataset.mode);return}
   if(t.dataset.add){addToCart(PRODUCTS.find(x=>x.id===t.dataset.add),1);return}
   const f=ACT[t.dataset.act];if(f)f(t,e);
 });
@@ -1240,7 +1241,7 @@ const BIND={
 ["input","change"].forEach(ev=>document.addEventListener(ev,e=>{const b=e.target.dataset&&e.target.dataset.bind;if(!b)return;if(b==="giftMsg"&&ev==="change")return;if((b==="gift"||b==="beads")&&ev==="input")return;BIND[b](e.target)}));
 
 function bindCustomForm(){
-  if(S.preset){$("#cf-type").value=S.preset;if(S.ref){const r=PRODUCTS.find(x=>x.id===S.ref);if(r)$("#cf-desc").value=`Je souhaite le modèle « ${r.name} » refait sur commande.`}$("#cf-desc").placeholder="Ex. : le renne de Noël avec sa sacoche rouge, environ 25 cm, pour un enfant de 3 ans…"}
+  if(S.preset){$("#cf-type").value=S.preset;if(S.ref){const r=PRODUCTS.find(x=>x.id===S.ref);if(r)$("#cf-desc").value=S.refColor?`Je souhaite le modèle « ${r.name} » dans d'autres couleurs : `:`Je souhaite le modèle « ${r.name} » refait sur commande.`}$("#cf-desc").placeholder="Ex. : le renne de Noël avec sa sacoche rouge, environ 25 cm, pour un enfant de 3 ans…"}
   const file=$("#cf-file"),drop=$("#drop");
   const show=f=>{if(!f||!f.type.startsWith("image/"))return;const r=new FileReader();r.onload=()=>{const img=$("#drop-img");img.src=r.result;img.hidden=false;$("#drop-text").innerHTML=`<b>${esc(f.name)}</b><br><span class="small muted">Cliquez pour changer d'image</span>`};r.readAsDataURL(f)};
   file.addEventListener("change",()=>show(file.files[0]));

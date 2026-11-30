@@ -20,6 +20,9 @@ côté) : prix accessibles qui rentabilisent ses créations, sans viser un salai
   (exemples), encart « Envie d'un autre doudou ? » (modèles sur commande → formulaire).
 - **Boutique** : filtres par catégorie (Peluches & doudous, Noël, Attrape-rêves) et par mode
   d'achat.
+- **Couleurs modifiables** (peluches + attrape-rêves) : encart sur chaque fiche « Toutes les couleurs
+  sont modifiables » + bouton « Demander d'autres couleurs » (formulaire pré-rempli). Pas sur Noël
+  pour l'instant.
 - **Statut « vendue »** : mettre `sold:true` sur une création → pastille « Vendue · refaisable sur
   commande », plus d'ajout au panier, bouton « Demander à la refaire » (formulaire pré-rempli).
   Pour l'instant rien n'est vendu. Les pièces uniques affichent « si elle trouve preneur, Fabienne
