@@ -115,8 +115,12 @@ nav.main button[aria-current="page"]{color:var(--accent);font-weight:700}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .hero-art{position:relative;max-width:440px;width:100%;justify-self:center}
 .hero-art .frame{border-radius:200px 200px 24px 24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:200/240;max-width:100%}
-.hero-art .note{position:absolute;left:-18px;bottom:28px;background:var(--surface);padding:10px 16px;border-radius:12px;box-shadow:var(--shadow);transform:rotate(-3deg);max-width:220px}
-.hero-art .note .hand{font-size:1.35rem}
+.hero-art .frame.photo{background:#fff;display:block;width:100%;padding:0;border:0;cursor:pointer}
+.hero-art .frame.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-art .hero-small{position:absolute;right:-8px;bottom:-22px;width:50%;aspect-ratio:1;border-radius:20px;overflow:hidden;background:#fff;box-shadow:var(--shadow);border:4px solid var(--surface);padding:0;cursor:pointer}
+.hero-art .hero-small img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-art .note{position:absolute;left:-18px;bottom:28px;width:max-content;max-width:min(220px,46%);background:var(--surface);padding:10px 16px;border-radius:12px;box-shadow:var(--shadow);transform:rotate(-3deg);max-width:220px}
+.hero-art .note .hand{font-size:clamp(1.1rem,3.4vw,1.35rem)}
 .sway{transform-origin:100px 0;animation:sway 6s ease-in-out infinite}
 @keyframes sway{0%,100%{transform:rotate(-1.6deg)}50%{transform:rotate(1.6deg)}}
 @media (prefers-reduced-motion:reduce){.sway{animation:none}*{scroll-behavior:auto!important;transition:none!important}}
@@ -888,7 +892,7 @@ V.home=()=>`
     <p class="lead">Peluches douces, attrape-rêves et décorations de Noël, imaginés et réalisés à la main par Fabienne. Chaque pièce est unique, chaque colis est préparé avec soin.</p>
     <div class="ctas"><button class="btn btn-primary" data-go="shop">Découvrir la boutique ${ico("arrow")}</button><button class="btn btn-ghost" data-go="product" data-id="surmesure">Créer mon attrape-rêves</button></div>
   </div>
-  <div class="hero-art"><div class="frame" id="hero-frame">${heroArt()}</div><div class="note"><span class="hand">« Chaque nœud est fait à la main, avec patience. »</span></div></div>
+  <div class="hero-art"><button class="frame photo" id="hero-frame" data-go="product" data-id="mandala-dore" aria-label="Voir l'attrape-rêves Mandala doré"><img src="img/mandala-dore.jpg" alt="Attrape-rêves Mandala doré au crochet, plumes brunes et perles en bois" width="900" height="900" fetchpriority="high"></button><button class="hero-small" data-go="product" data-id="dragon" aria-label="Voir le Dragon des Neiges"><img src="img/dragon.jpg" alt="Dragon des Neiges, peluche au crochet crème et bleu ardoise" width="900" height="900"></button><div class="note"><span class="hand">« Chaque nœud est fait à la main, avec patience. »</span></div></div>
 </div></section>
 <section class="band alt" style="padding-block:40px"><div class="wrap"><div class="reassure">${reassureHTML()}</div></div></section>
 <section class="band"><div class="wrap">
@@ -920,8 +924,11 @@ V.home=()=>`
   <div class="about-text">
     <span class="eyebrow">La créatrice</span>
     <h2>Bonjour, moi c'est Fabienne</h2>
-    <p>Je fais du crochet depuis plusieurs années. J'ai appris toute seule, maille après maille, et le fil ne m'a plus quittée : il m'accompagne le soir et le week-end.</p>
-    <p>Je choisis chaque matière moi-même, je tisse et je crochète chaque pièce une par une. Rien n'est fabriqué en série : quand vous commandez, c'est à moi que vous parlez, et c'est moi qui prépare votre colis.</p>
+    <p>Le crochet, c'est ma passion depuis plusieurs années. J'ai appris toute seule, maille après maille, et le fil ne m'a plus jamais quittée.</p>
+    <p>Je suis très minutieuse : je fais attention à chaque détail, du regard d'une peluche aux finitions d'un attrape-rêves. Une création n'est terminée que lorsqu'elle me plaît vraiment.</p>
+    <p>Peluches, décorations de Noël, attrape-rêves… je peux réaliser énormément de choses, y compris sur commande : un modèle de la boutique dans d'autres couleurs, ou une idée bien à vous. N'hésitez pas à me la confier.</p>
+    <p>Je choisis chaque matière moi-même et je crochète chaque pièce une par une. Rien n'est fabriqué en série : quand vous commandez, c'est à moi que vous parlez, et c'est moi qui prépare votre colis.</p>
+    <div><button class="btn btn-ghost" data-go="custom">Me proposer un projet ${ico("arrow")}</button></div>
     <p class="hand">Merci de faire vivre l'artisanat avec moi.</p>
     <span class="sig">Fabienne Cerqueira</span>
   </div>

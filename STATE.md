@@ -12,7 +12,8 @@ côté) : prix accessibles qui rentabilisent ses créations, sans viser un salai
 - Copie privée sur claude.ai (artifact de l'ancien compte, non modifiable depuis un autre compte).
 
 ### Pages et fonctions codées et validées
-- **Accueil** : héro, bandeau de réassurance (fait main en France, matières, emballage, lien
+- **Accueil** : héro (2 vraies photos : attrape-rêves Mandala doré + Dragon des Neiges, cliquables ;
+  peluches et attrape-rêves comptent autant), bandeau de réassurance (fait main en France, matières, emballage, lien
   créatrice), 8 créations vedettes + « Voir les N créations », 3 modes de commande (stock / sur
   modèle / sur-mesure), aperçu du configurateur, présentation de Fabienne (photo du logo sur
   toile), avis et galerie « Chez vous » (EXEMPLES, signalés comme tels), fil Instagram/TikTok
@@ -63,8 +64,8 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
 - Yeux des peluches : **crochetés** pour l'abeille, l'épouvantail, le dragon, la grenouille et la
   pieuvre (champ `eyes:"crochet"`) ; les autres peluches = yeux de sécurité → carnet de soins
   « Ne convient pas aux enfants de moins de 36 mois » (mention prudente, à revoir avec l'EN 71).
-- Présentation de Fabienne : fait du crochet depuis plusieurs années, **a appris seule**, le soir et
-  le week-end. Pas encore de vidéos Instagram / TikTok (projet).
+- Présentation de Fabienne : crochet = sa passion depuis plusieurs années, **a appris seule**, très
+  minutieuse (chaque détail), réalise énormément de choses, aussi sur commande. Pas encore de vidéos Instagram / TikTok (projet).
 - Frais de port : tarifs publics 2026 au poids (Mondial Relay 4,15 € ≤ 500 g, 5,99 € ≤ 1 kg ;
   Colissimo 7,59 € / 9,59 €), emballage compté 100 g, pas de supplément de volume.
 - Paiement envisagé : **site actuel + liens de paiement Stripe** (0 € / mois) ; Shopify possible
