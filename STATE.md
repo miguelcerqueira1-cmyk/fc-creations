@@ -79,6 +79,8 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
 - Yeux des peluches : **crochetés** pour l'abeille, l'épouvantail, le dragon, la grenouille et la
   pieuvre (champ `eyes:"crochet"`) ; les autres peluches = yeux de sécurité → carnet de soins
   « Ne convient pas aux enfants de moins de 36 mois » (mention prudente, à revoir avec l'EN 71).
+  01/12/2026 : l'utilisateur confirme que **les yeux de sécurité utilisés sont aux normes** (vérifié).
+  Descriptions « doudou » gardées telles quelles (décision de l'utilisateur).
 - Présentation de Fabienne : crochet = sa passion depuis plusieurs années, **a appris seule**, très
   minutieuse (chaque détail), réalise énormément de choses, aussi sur commande. Pas encore de vidéos Instagram / TikTok (projet).
 - Frais de port : tarifs publics 2026 au poids (Mondial Relay 4,15 € ≤ 500 g, 5,99 € ≤ 1 kg ;
