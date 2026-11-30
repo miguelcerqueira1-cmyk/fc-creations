@@ -90,6 +90,16 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
 - Modèles des livres de patrons : pas de photos du livre ; « catalogue complet sur demande »
   via l'encart et le formulaire.
 
+## 3 bis. Communication
+- Kit réseaux (artifact privé claude.ai) : 33 épingles Pinterest, 6 premières publications
+  Instagram/Facebook, message pour les groupes locaux (Lille). Pas de tableau « naissance ».
+- `communication/pinterest-epingles.csv` : import en masse des 33 épingles (compte pro Pinterest,
+  sur ordinateur : Paramètres → Créer des épingles en masse). Photos lues sur le site public :
+  à régénérer si l'adresse du site change.
+- Plan : fiche Google (à la réception du SIRET), Instagram, Page Facebook (pas le compte perso),
+  Pinterest, groupes Facebook locaux ; ~1 h / semaine ; pub payante seulement quand le paiement
+  marche (3–5 €/jour, Lille + 30 km). Vidéos : mains seulement, à confirmer avec Fabienne.
+
 ## 4. Administratif
 - Micro-entreprise **déposée le 09/11/2026** au guichet unique INPI : entrepreneur individuel,
   activité artisanale non réglementée (fabrication textile au crochet), nom commercial
