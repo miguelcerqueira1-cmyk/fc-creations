@@ -20,6 +20,19 @@ côté) : prix accessibles qui rentabilisent ses créations, sans viser un salai
   (exemples), encart « Envie d'un autre doudou ? » (modèles sur commande → formulaire).
 - **Boutique** : filtres par catégorie (Peluches & doudous, Noël, Attrape-rêves) et par mode
   d'achat.
+- **Adresse par page** (30/11/2026) : `#creation/dragon`, `#boutique/noel`, `#sur-mesure`,
+  `#questions`, `#avis` → liens partageables, bouton retour du téléphone fonctionnel, titre
+  d'onglet par création.
+- **Aperçu de partage** (WhatsApp, Facebook…) : `img/apercu-partage.jpg` (logo + mandala + dragon +
+  lutin) ; icônes `img/favicon-32.png`, `img/icone-180.png` ; langue fr + description Google.
+  ⚠️ L'adresse du site est écrite dans les balises `og:` : à changer avec le nom de domaine.
+- **FAQ** (`#questions`, menu « Questions » + pied de page) : 9 questions, réponses tirées des
+  infos validées (couleurs, autres modèles, âge/yeux, délais, livraison, cadeau, matières,
+  entretien, retours).
+- **Réglage `EXEMPLES`** (dans `index.html`) : `true` = avis, galerie « Chez vous » et fil
+  Instagram/TikTok d'exemple visibles ; **mettre `false` au lancement** (faux avis interdits) →
+  ces sections et le menu « Avis » disparaissent. Vrais avis prévus : proches ayant déjà acheté
+  (avis Google aussi).
 - **Couleurs modifiables** (peluches, attrape-rêves et Noël) : encart sur chaque fiche « Toutes les
   couleurs sont modifiables » + bouton « Demander d'autres couleurs » (formulaire pré-rempli).
 - **Statut « vendue »** : mettre `sold:true` sur une création → pastille « Vendue · refaisable sur
@@ -103,8 +116,10 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
 5. À réception du SIRET : Bourso Business, URSSAF, assurance RC Pro, **médiateur de la
    consommation**, puis rédiger **mentions légales, CGV, confidentialité**.
 6. Brancher le paiement, le formulaire sur-mesure et la newsletter (service d'envoi à choisir) ;
-   remplacer les avis d'exemple par de vrais avis.
-7. Migrer vers un hébergement compatible avec la vente (Netlify / Cloudflare Pages) + domaine.
+   passer `EXEMPLES` à `false`, puis ajouter les vrais avis (proches, avis Google).
+7. Migrer vers un hébergement compatible avec la vente (Netlify / Cloudflare Pages) + domaine
+   (le nom du site pourra changer à la création de l'entreprise) ; mettre à jour `og:url` et
+   `og:image` dans l'en-tête de `index.html`, et régénérer l'image d'aperçu si le nom change.
 8. Peluches : fournitures EN 71, dossier technique, déclaration UE, étiquettes CE ; vêtements :
    étiquettes de composition.
 9. Remettre le petit chat gris quand il sera refait.

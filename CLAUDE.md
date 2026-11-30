@@ -28,10 +28,14 @@ créatif & tissage ») : peluches, décorations de Noël, attrape-rêves, vêtem
   provisoire, weight g, dims carton cm, size, care, photos, desc, fair {mat €, h heures} interne),
   `CATS`, `MATIERES` (par catégorie), `RATES` (Mondial Relay / Colissimo, au poids), `SIZES`,
   `HOOPS` / `FEATHERS` / `RIBBONS` (attrape-rêves personnalisé), `REVIEWS` / `HOMES` / `FEED`
-  (exemples), `FEATURED` (8 créations de l'accueil), `NAV`.
-- Vues : `V.home`, `V.shop`, `V.product`, `V.custom` (formulaire sur-mesure), `V.reviews` ; routeur
-  `go(view,id,cat,mode)` ; actions par `data-act` / `data-go` / `data-bind` ; panier en
+  (exemples, affichés seulement si `EXEMPLES=true`), `FAQ`, `VETEMENTS_ARCHIVE` (non affichés), `FEATURED` (8 créations de l'accueil), `NAV`.
+- Vues : `V.home`, `V.shop`, `V.product`, `V.custom` (formulaire sur-mesure), `V.reviews`, `V.faq` ;
+  routeur `go(view,id,cat,mode)` qui écrit l'adresse (`#creation/<id>`, `#boutique/<cat>`,
+  `#sur-mesure`, `#questions`, `#avis`) ; `routeFromHash()` la relit (lien direct, bouton retour) ; actions par `data-act` / `data-go` / `data-bind` ; panier en
   `localStorage` (`fc-cart`) dans un tiroir latéral.
+- Champs utiles : `sold:true` (vendue, refaisable), `eyes:"crochet"` (yeux crochetés).
+- En-tête : balises `og:` (aperçu de partage) avec l'adresse absolue du site, à mettre à jour si
+  l'adresse change.
 - Ajouter une création : une entrée dans `PRODUCTS` (avant `nuit-marine` pour les peluches) +
   photos dans `img/` traitées avec `outils/` ; vérifier sur téléphone (390 px) et ordinateur.
 

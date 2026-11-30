@@ -1,5 +1,21 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>FC Créations</title>
+<!doctype html><html lang="fr"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>FC Créations · Créations au crochet faites main en France</title>
+<meta name="description" content="Peluches, attrape-rêves et décorations de Noël au crochet, faits main en France par Fabienne. Pièces uniques, couleurs modifiables sur demande.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="FC Créations">
+<meta property="og:title" content="FC Créations · Créations au crochet faites main en France">
+<meta property="og:description" content="Peluches, attrape-rêves et décorations de Noël au crochet, faits main en France par Fabienne. Pièces uniques, couleurs modifiables sur demande.">
+<meta property="og:url" content="https://miguelcerqueira1-cmyk.github.io/fc-creations/">
+<meta property="og:image" content="https://miguelcerqueira1-cmyk.github.io/fc-creations/img/apercu-partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo FC Créations, attrape-rêves Mandala doré, Dragon des Neiges et Lutin de Noël au crochet">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/icone-180.png">
+<meta name="theme-color" content="#F5EFE6">
+</head><body>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -324,6 +340,14 @@ td.num,th.num{text-align:right}
 .success{background:var(--sage-soft);color:var(--ink);border-radius:var(--r);padding:20px;display:grid;gap:8px}
 .success h3{color:var(--sage-ink)}
 
+.faq{display:grid;gap:10px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 18px}
+.faq summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 12px;color:var(--ink-soft)}
+.faq details .link-btn{margin-bottom:14px}
 .callout{border-left:3px solid var(--sage);padding:4px 0 4px 14px;color:var(--ink-soft);font-size:.93rem}
 
 /* footer */
@@ -421,6 +445,7 @@ footer.site{background:var(--surface);border-top:1px solid var(--line);margin-to
       <div>
         <h4>Infos pratiques</h4>
         <div class="foot-links">
+          <button data-go="faq">Questions fréquentes</button>
           <button data-act="legal" data-v="livraison">Livraison &amp; retours</button>
           <button data-act="legal" data-v="cgv">Conditions générales de vente</button>
           <button data-act="legal" data-v="mentions">Mentions légales</button>
@@ -934,7 +959,7 @@ V.home=()=>`
     <span class="sig">Fabienne Cerqueira</span>
   </div>
 </div></section>
-<section class="band"><div class="wrap">
+${EXEMPLES?`<section class="band"><div class="wrap">
   <div class="sec-head"><div><span class="eyebrow">Avis clients & galerie « Chez vous »</span><h2>Elles ont trouvé leur place</h2></div><button class="btn btn-ghost" data-go="reviews">Tous les avis et photos</button></div>
   <p style="margin-bottom:20px"><span class="sample">Contenu d'exemple, à remplacer par vos vrais avis</span></p>
   <div class="reviews">${S.reviews.slice(0,3).map(reviewCard).join("")}</div>
@@ -944,7 +969,7 @@ V.home=()=>`
   <div class="sec-head"><div><span class="eyebrow">Instagram & TikTok</span><h2>Les coulisses de l'atelier</h2><p class="muted">Bientôt : nouveautés et pièces en cours, en photos et en vidéos.</p></div>
   <div class="social-links"><a class="btn btn-ghost" href="https://www.instagram.com/" target="_blank" rel="noopener">${ico("instagram")}Suivre sur Instagram</a><a class="btn btn-ghost" href="https://www.tiktok.com/" target="_blank" rel="noopener">${ico("tiktok")}Suivre sur TikTok</a></div></div>
   <div class="feed">${feedHTML()}</div>
-</div></section>`;
+</div></section>`:""}`;
 function heroArt(){
   const inner=dcArt({hoop:"blanc",feather:"naturel",ribbons:["dentelle","satin","lin"],size:"L",beads:true});
   return `<svg viewBox="0 0 200 240" role="img" aria-label="Attrape-rêves terracotta aux plumes naturelles"><rect width="200" height="240" fill="#EAD9CB"/><circle cx="100" cy="100" r="92" fill="#F5EFE6" opacity=".55"/><g class="sway">${inner}</g></svg>`;
@@ -956,6 +981,9 @@ function portraitArt(){
   <path d="M30 222 L150 46" stroke="#B98B5E" stroke-width="7" stroke-linecap="round"/><path d="M150 46 q8 -10 2 -16" fill="none" stroke="#B98B5E" stroke-width="7" stroke-linecap="round"/>
   <path d="M152 186 C172 196 178 216 168 236" fill="none" stroke="#A84C38" stroke-width="3"/></svg>`;
 }
+/* Contenus d'exemple (avis, galerie « Chez vous », fil Instagram/TikTok).
+   Mettre false au lancement : ces sections disparaissent jusqu'à l'arrivée des vrais avis. */
+const EXEMPLES=true;
 const FEATURED=["lutin","casse-or","nuit-marine","dragon","chien","ciel-ete","abeille","monstre"];
 function homeGrid(){
   const list=S.filter==="all"?FEATURED.map(id=>PRODUCTS.find(p=>p.id===id)):PRODUCTS.filter(p=>p.cat===S.filter&&p.mode!=="custom").slice(0,8);
@@ -1016,10 +1044,10 @@ V.product=()=>{
     </div>
   </div>
   </div>
-  <section class="band alt"><div class="wrap">
+  ${EXEMPLES?`<section class="band alt"><div class="wrap">
     <div class="sec-head"><div><span class="eyebrow">Avis sur cette création</span><h2>${prodRev.length?"Ce qu'en disent les clients":"Soyez la première personne à donner votre avis"}</h2></div><button class="btn btn-ghost" data-go="reviews">Voir la galerie « Chez vous »</button></div>
     ${prodRev.length?`<div class="reviews">${prodRev.map(reviewCard).join("")}</div>`:`<p class="muted">Les avis apparaîtront ici après les premières commandes.</p>`}
-  </div></section>
+  </div></section>`:""}
   <section class="band"><div class="wrap"><div class="sec-head"><div><span class="eyebrow">Vous aimerez aussi</span><h2>Autres créations</h2></div></div><div class="grid">${related.map(card).join("")}</div>${p.cat==="peluches"||p.cat==="noel"?moreBand():""}</div></section>`;
 };
 function thumbsHTML(p){
@@ -1128,6 +1156,24 @@ V.reviews=()=>{
   </div></section>`;
 };
 
+const FAQ=[
+  ["Puis-je choisir d'autres couleurs ?","Oui : toutes les couleurs sont modifiables. Peluches, attrape-rêves et décorations de Noël peuvent être refaits sur commande dans les couleurs de votre choix. Sur chaque fiche, le lien « Demander d'autres couleurs » prépare votre demande.","custom"],
+  ["Je ne trouve pas le modèle que je cherche.","Fabienne réalise énormément d'autres modèles sur commande. Décrivez votre idée (et ajoutez une photo d'inspiration si vous en avez une) : elle vous répond avec un devis.","custom"],
+  ["Les peluches conviennent-elles aux tout-petits ?","Cela dépend des yeux. L'abeille, l'épouvantail, le dragon, la grenouille et la pieuvre ont des yeux crochetés, sans pièce rapportée. Les autres peluches ont des yeux de sécurité : elles ne conviennent pas aux enfants de moins de 36 mois. L'information est rappelée dans l'onglet « Carnet de soins » de chaque fiche."],
+  ["Quels sont les délais ?","Les pièces prêtes à l'envoi sont préparées en 1 à 2 jours, puis comptez 2 à 4 jours d'acheminement. Pour une création refaite sur commande ou sur-mesure, le délai vous est indiqué avec le devis. La date de livraison estimée s'affiche sur chaque fiche."],
+  ["Où livrez-vous, et combien coûte l'envoi ?","Pour l'instant, en France métropolitaine uniquement, en point relais (Mondial Relay) ou à domicile (Colissimo). Les frais dépendent du poids du colis : à partir de 4,15 € en point relais. Ils s'affichent sur chaque fiche et dans le panier, avant la commande."],
+  ["Puis-je offrir une création ?","Oui : ajoutez l'emballage cadeau (+ 3,90 €). Papier de soie, ruban en coton, et un mot doux que Fabienne écrit à la main avec votre message."],
+  ["En quoi sont faites les créations ?","Peluches et décorations de Noël : fil 100 % acrylique certifié OEKO-TEX® Standard 100, rembourrage 100 % polyester. Attrape-rêves : fil de coton, cercle, plumes, rubans et perles. La composition est indiquée sur chaque fiche, onglet « Détails »."],
+  ["Comment entretenir ma peluche ?","Lavage à la main à 30 °C avec un savon doux, sans frotter, puis séchage à plat. Pour un attrape-rêves : pas d'eau, un simple dépoussiérage (sèche-cheveux à froid ou plumeau). Les conseils complets sont dans l'onglet « Carnet de soins »."],
+  ["Puis-je retourner un article ?","Oui, sous 14 jours pour les pièces de la boutique, frais de retour à votre charge. Les créations personnalisées (couleurs ou modèle sur-mesure) ne peuvent pas être retournées, c'est pourquoi chaque étape est validée avec vous."]
+];
+V.faq=()=>`<section class="band" style="padding-top:40px"><div class="wrap" style="max-width:780px">
+  <span class="eyebrow">Questions fréquentes</span><h1 style="font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:24px">Vos questions, nos réponses</h1>
+  <div class="faq">${FAQ.map(([q,a,to])=>`<details><summary>${q}</summary><p>${a}</p>${to?`<button class="link-btn" data-go="${to}">Faire une demande</button>`:""}</details>`).join("")}</div>
+  <p class="muted" style="margin-top:28px">Une autre question ? Fabienne vous répond elle-même.</p>
+  <div style="margin-top:12px"><button class="btn btn-primary" data-go="custom">Écrire à Fabienne ${ico("arrow")}</button></div>
+</div></section>`;
+
 /* ---------- cart ---------- */
 function cartLines(){return S.cart.map(it=>{const p=PRODUCTS.find(x=>x.id===it.id);return {...lineOf(p,it.qty,it.custom),it,p,price:it.custom?customPrice(it.custom):p.price}})}
 const cartCount=()=>S.cart.reduce((a,i)=>a+i.qty,0);
@@ -1173,19 +1219,39 @@ const LEGAL={
 };
 
 /* ---------- navigation ---------- */
-const NAV=[["home","Accueil"],["shop","Boutique"],["product","Personnaliser","surmesure"],["custom","Sur-mesure"],["reviews","Avis"]];
+const NAV=[["home","Accueil"],["shop","Boutique"],["product","Personnaliser","surmesure"],["custom","Sur-mesure"],["faq","Questions"]].concat(EXEMPLES?[["reviews","Avis"]]:[]);
 function renderNav(){
   const cur=v=>{if(v[0]==="product")return S.view==="product"&&S.pid==="surmesure";return S.view===v[0]};
   const html=NAV.map(v=>`<button data-go="${v[0]}" ${v[2]?`data-id="${v[2]}"`:""} ${cur(v)?'aria-current="page"':""}>${v[1]}</button>`).join("");
   $("#nav").innerHTML=html;$("#mnav").innerHTML=html;
 }
-function go(view,id,cat,mode){
+const SLUG={shop:"boutique",custom:"sur-mesure",reviews:"avis",faq:"questions"};
+function hashFor(){
+  if(S.view==="product")return "#creation/"+S.pid;
+  if(S.view==="shop")return "#boutique"+(S.filter!=="all"?"/"+S.filter:"");
+  return SLUG[S.view]?"#"+SLUG[S.view]:"";
+}
+function routeFromHash(){
+  const [a,b]=decodeURIComponent(location.hash.slice(1)).split("/");
+  const back=Object.fromEntries(Object.entries(SLUG).map(([k,v])=>[v,k]));
+  if(a==="creation"&&PRODUCTS.some(p=>p.id===b))return go("product",b,null,null,true);
+  if(a==="boutique")return go("shop",null,CATS[b]&&b!=="all"?b:null,null,true);
+  if(back[a]&&V[back[a]]&&(a!=="avis"||EXEMPLES))return go(back[a],null,null,null,true);
+  go("home",null,null,null,true);
+}
+window.addEventListener("popstate",routeFromHash);
+function go(view,id,cat,mode,fromUrl){
+  if(!V[view]||(view==="reviews"&&!EXEMPLES))view="home";
   S.view=view;
   if(id){S.pid=id;S.pdThumb=PRODUCTS.some(x=>x.id===id&&x.photos)?"0":"face";S.pdTab="desc";S.pdQty=1}
   if(cat)S.filter=cat;else if(view==="shop")S.filter="all";
   S.mode=mode||"all";
   S.navOpen=false;$("#mnav").hidden=true;$("#burger").setAttribute("aria-expanded","false");
   closeLayer();render();window.scrollTo({top:0});
+  const p=view==="product"&&PRODUCTS.find(x=>x.id===S.pid);
+  document.title=(p?p.name+" · ":view==="shop"&&S.filter!=="all"?CATS[S.filter]+" · ":"")+"FC Créations · Créations au crochet faites main en France";
+  const hh=hashFor();
+  if(!fromUrl&&hh!==location.hash)history.pushState(null,"",hh||location.pathname+location.search);
 }
 function render(){$("#main").innerHTML=V[S.view]();renderNav();updateCount();if(S.view==="custom")bindCustomForm();if(S.view==="reviews")bindReviewForm()}
 
@@ -1205,7 +1271,7 @@ function refreshShip(){if(S.view==="product"){const p=PRODUCTS.find(x=>x.id===S.
 const ACT={
   cart:()=>openDrawer(), close:()=>closeLayer(),
   menu:()=>{S.navOpen=!S.navOpen;$("#mnav").hidden=!S.navOpen;$("#burger").setAttribute("aria-expanded",S.navOpen)},
-  filter:t=>{S.filter=t.dataset.v;if(S.view==="home"){$("#home-grid").innerHTML=homeGrid();document.querySelectorAll('[data-act="filter"]').forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.filter))}else render()},
+  filter:t=>{S.filter=t.dataset.v;if(S.view==="home"){$("#home-grid").innerHTML=homeGrid();document.querySelectorAll('[data-act="filter"]').forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===S.filter))}else{render();history.replaceState(null,"",hashFor()||location.pathname+location.search)}},
   mode:t=>{S.mode=t.dataset.v;render()},
   size:t=>{S.custom.size=t.dataset.v;refreshConfig()},
   hoop:t=>{S.custom.hoop=t.dataset.v;refreshConfig()},
@@ -1283,7 +1349,7 @@ document.querySelectorAll("[data-i]").forEach(el=>{el.insertAdjacentHTML("afterb
 $("#logo-mark").innerHTML=logoMark();
 $("#foot-logo").innerHTML=logoFull();
 $("#foot-reassure").innerHTML=reassureHTML();
-render();
+routeFromHash();
 </script>
 
 </body></html>
