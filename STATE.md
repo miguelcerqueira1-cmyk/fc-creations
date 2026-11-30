@@ -1,0 +1,109 @@
+# STATE.md — état d'avancement FC Créations (mis à jour le 30/11/2026)
+
+À lire en premier à chaque reprise. À mettre à jour à chaque avancée.
+
+## 1. Objectif
+Ouvrir la boutique en ligne **début 2027**. Activité passion de Fabienne (elle est salariée à
+côté) : prix accessibles qui rentabilisent ses créations, sans viser un salaire pour l'instant.
+
+## 2. Ce qui est en ligne (site maquette)
+- Lien public : https://miguelcerqueira1-cmyk.github.io/fc-creations/
+- (Ancienne adresse `…/-coach-echecs/fc-creations/` = redirection vers celle-ci.)
+- Copie privée sur claude.ai (artifact de l'ancien compte, non modifiable depuis un autre compte).
+
+### Pages et fonctions codées et validées
+- **Accueil** : héro, bandeau de réassurance (fait main en France, matières, emballage, lien
+  créatrice), 8 créations vedettes + « Voir les N créations », 3 modes de commande (stock / sur
+  modèle / sur-mesure), aperçu du configurateur, présentation de Fabienne (photo du logo sur
+  toile), avis et galerie « Chez vous » (EXEMPLES, signalés comme tels), fil Instagram/TikTok
+  (exemples), encart « Envie d'un autre doudou ? » (modèles sur commande → formulaire).
+- **Boutique** : filtres par catégorie (Peluches & doudous, Noël, Attrape-rêves, Vêtements) et
+  par mode d'achat.
+- **Fiche produit** : galerie de photos (miniatures), badge stock, prix, phrase « crochetée à la
+  main… », emballage cadeau + mot manuscrit (+ 3,90 €, aperçu de la carte), quantité, frais de
+  port (Mondial Relay / Colissimo au poids) et date de livraison estimée, onglets Détails
+  (dimensions, **matières**, poids, carton) / Carnet de soins / Livraison, avis, « Vous aimerez
+  aussi ».
+- **Attrape-rêves personnalisé** : taille 15 / 22 / 30 cm (29 / 35 / 45 €), cercle **blanc ou
+  noir uniquement**, 7 couleurs de plumes, jusqu'à 3 rubans parmi 7, perles bois + 2 €, résumé
+  dynamique, aperçu dessiné.
+- **Projet sur-mesure** : formulaire (type, occasion, date, budget, description, photo
+  d'inspiration, coordonnées) — **n'envoie rien pour l'instant**.
+- **Avis** : liste + galerie + formulaire (non enregistré).
+- **Panier** : tiroir, quantités, emballage cadeau, transporteur, total ; « Passer commande »
+  = fenêtre d'explication (aucun paiement branché).
+- Pied de page : newsletter (non enregistrée), liens, réassurance, mentions légales en liste à
+  compléter.
+- Retirés à la demande : page/onglet « Prix juste » (détail matières/temps), dessins d'exemple,
+  pantin (Pinocchio), peluche tachetée (Marsupilami), petit chat gris (sera refait).
+
+### Catalogue (45 fiches) — prix validés sauf vêtements
+| Catégorie | Créations et prix |
+|---|---|
+| Noël | Lutin 40 cm 39 € · Lutine 38 cm 39 € · Casse-noisette Soldat rouge 54 cm 59 € · Casse-noisette Boutons d'or 70 cm 79 € · Gnome des neiges 60 cm 59 € · Gnome des bois 60 cm 59 € |
+| Peluches | Baleines jaune / rose 7 cm 12 € · Chien, Tortue des mers, Pieuvre, Grenouille (10–15 cm) 22 € · Petit Bouc 29 € · Tortue Exploratrice 35 € · Lapin, Loup, Monstre, Épouvantail, Hippopotames ×2, Lion, Vache, Éléphant, Loutre 39 € · Gorille, Petit Voyageur 45 € · Dragon des Neiges 49 € · Abeille 50 cm 59 € |
+| Attrape-rêves | Nuit marine, Mandala doré, Mandala Lune blanche, Sous-bois (Ø 50 cm) 65 € · triple Ciel d'été (20/15/10 cm) 49 € · personnalisé 29–45 € |
+| Vêtements (taille L) | Ensemble à franges, Poncho, Pull Bleuet, Pull écru, 5 gilets, Débardeur : **prix provisoires 39–75 €** |
+
+Grille de prix validée (peluches, temps « devant la télé ») : mini 12 € · petites 22 € ·
+moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières très peu chères (laine
+1,99 € / 100 g, yeux quelques centimes).
+
+## 3. Choix validés
+- Identité : logo officiel redessiné, palette terracotta / lin / sauge, photos **fond blanc**.
+- Matières affichées : peluches et Noël « Fil 100 % acrylique, rembourrage 100 % polyester » +
+  « Fil certifié OEKO-TEX® Standard 100 » (laine Zeeman, toutes les pelotes identiques) ;
+  vêtements « 100 % acrylique » ; attrape-rêves « Fil de coton, cercle, plumes, rubans, perles ».
+- Frais de port : tarifs publics 2026 au poids (Mondial Relay 4,15 € ≤ 500 g, 5,99 € ≤ 1 kg ;
+  Colissimo 7,59 € / 9,59 €), emballage compté 100 g, pas de supplément de volume.
+- Paiement envisagé : **site actuel + liens de paiement Stripe** (0 € / mois) ; Shopify possible
+  plus tard. Décision finale à prendre.
+- Peluches déjà faites (ouate d'oreiller) : à terme **fournitures 100 % EN 71** ; idée validée :
+  les garder comme modèles d'exposition et refaire sur commande.
+- Modèles des livres de patrons : pas de photos du livre ; « catalogue complet sur demande »
+  via l'encart et le formulaire.
+
+## 4. Administratif
+- Micro-entreprise **déposée le 09/11/2026** au guichet unique INPI : entrepreneur individuel,
+  activité artisanale non réglementée (fabrication textile au crochet), nom commercial
+  « FC créations », domicile, déclaration trimestrielle, micro-BIC, franchise de TVA, versement
+  libératoire OUI, diffusion INSEE non. **SIRET en attente** (numéro de dossier conservé par
+  l'utilisateur).
+- Banque : BoursoBank perso pour les achats de démarrage ; **Bourso Business** à ouvrir avec le
+  SIREN (le compte perso ne doit pas recevoir les ventes).
+- Mail à envoyer à Rascol pour certificats EN 71 (yeux 8 mm, fibre Hoooked, Catona) — en
+  attente. Sources EN 71 repérées : Atelier de la Création (yeux EN71-1/2/3), Mercerie Durand
+  (ouate EN 71), Gründl / Catona / Yarn and Colors (fils EN71-3).
+
+## 5. Prochaines étapes (par priorité)
+1. **Tailles exactes** à recevoir : gorille, petit voyageur, lion, vache, tortue exploratrice,
+   éléphant, loutre, dragon, bouc → ajouter `size`, réajuster les prix si besoin (dragon : 49 € ou
+   59 € selon le temps réel).
+2. **Prix des vêtements** (temps : une soirée / quelques soirées / 1–2 semaines).
+3. Liens **Instagram et TikTok** + e-mail de contact (site, cartes, autocollants).
+4. Choisir **Stripe ou Shopify** ; réserver le **nom de domaine** (fc-creations.fr).
+5. À réception du SIRET : Bourso Business, URSSAF, assurance RC Pro, **médiateur de la
+   consommation**, puis rédiger **mentions légales, CGV, confidentialité**.
+6. Brancher le paiement, le formulaire sur-mesure et la newsletter (service d'envoi à choisir) ;
+   remplacer les avis d'exemple par de vrais avis.
+7. Migrer vers un hébergement compatible avec la vente (Netlify / Cloudflare Pages) + domaine.
+8. Peluches : fournitures EN 71, dossier technique, déclaration UE, étiquettes CE ; vêtements :
+   étiquettes de composition.
+9. Remettre le petit chat gris quand il sera refait.
+
+## 6. Points à corriger / à surveiller
+- Formulaires (sur-mesure, avis, newsletter) : affichage seulement, rien n'est envoyé.
+- Liens Instagram / TikTok génériques (instagram.com, tiktok.com).
+- Avis, galerie « Chez vous » et fil social = contenus d'exemple.
+- Gilet kaki (fil jaune) et débardeur (traces grises) : défauts visibles sur les photos.
+- Poids des colis estimés : à peser pour de vrai.
+- Toutes les créations sont en « pièce unique, prête à l'envoi » : préciser lesquelles sont
+  vendues / à refaire sur commande.
+- Fichiers d'impression (autocollants Ø 5 cm, carte merci A6 recto/verso, carte de soins A6)
+  générés dans une ancienne session et non gardés dans le dépôt : à régénérer (code dans
+  `logoFull()` + charte) quand les @ Instagram/TikTok et l'e-mail seront connus.
+
+## 7. Budget de lancement estimé (avec Stripe)
+Nom de domaine ~10 €/an · médiateur 50–150 € · RC Pro 100–300 €/an · étiquettes 20–40 € ·
+emballages 20–40 € · autocollants + cartes 30–55 € · fournitures EN 71 25–55 € (+ laine).
+Total ≈ 300 à 650 € la 1re année. Shopify : + 30–40 €/mois.
