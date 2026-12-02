@@ -33,6 +33,8 @@ côté) : prix accessibles qui rentabilisent ses créations, sans viser un salai
   l'utilisateur) → avis, galerie « Chez vous », fil Instagram/TikTok d'exemple et menu « Avis »
   masqués. Les remettre (`true`) seulement avec de vrais avis. Vrais avis prévus : proches ayant déjà acheté
   (avis Google aussi).
+- **Ton « je »** (02/12/2026) : tout le site parle à la première personne (Fabienne), prénom gardé
+  aux endroits clés.
 - **Couleurs modifiables** (peluches, attrape-rêves et Noël) : encart sur chaque fiche « Toutes les
   couleurs sont modifiables » + bouton « Demander d'autres couleurs » (formulaire pré-rempli).
 - **Statut « vendue »** : mettre `sold:true` sur une création → pastille « Vendue · refaisable sur

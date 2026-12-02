@@ -47,6 +47,8 @@ créatif & tissage ») : peluches, décorations de Noël, attrape-rêves, vêtem
 - **Photos produits : fond blanc uni**, format carré, création centrée, ombre douce.
   Exceptions validées : 2 attrape-rêves gardés sur leur mur coloré (bleu et terracotta).
 - Ton : français, chaleureux, simple ; « Fait main en France », lien direct avec la créatrice.
+  Le site parle **à la première personne** (« je » = Fabienne) ; le prénom reste aux endroits clés
+  (sous le logo, présentation, signature de la carte cadeau, « — Fabienne » de l'encart couleurs).
 
 ## Règles permanentes
 - **Téléphone d'abord** : aucun défilement horizontal (tester à 390 px).

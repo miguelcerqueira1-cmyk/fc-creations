@@ -611,7 +611,7 @@ const PRODUCTS=[
    desc:"Une dentelle blanche tendue dans un cercle de liane tressée, des plumes brunes, des rubans d'organza chocolat et des perles blanches : un attrape-rêves aux tons chauds et naturels."},
   {id:"surmesure",cat:"reves",name:"Attrape-rêves personnalisé",sub:"Composez-le couleur par couleur",mode:"custom",conf:[10,14],price:45,weight:200,dims:[32,26,6],
    art:{k:"dc"},bg:"#EDE0D2",care:"reve",
-   desc:"Choisissez la taille, la couleur du cercle, des plumes et jusqu'à trois rubans. Fabienne le réalise pour vous et vous envoie une photo avant l'expédition."}
+   desc:"Choisissez la taille, la couleur du cercle, des plumes et jusqu'à trois rubans. Je le réalise pour vous et je vous envoie une photo avant l'expédition."}
 ];
 /* Vêtements retirés du site (à remettre un par un dans PRODUCTS, prix à valider) */
 const VETEMENTS_ARCHIVE=[
@@ -878,7 +878,7 @@ const REASSURE=[
   {i:"flag",t:"Fait main en France",s:"Dans notre atelier, pièce par pièce"},
   {i:"leaf",t:"Matières choisies",s:"Fil certifié OEKO-TEX® pour les peluches et Noël"},
   {i:"package",t:"Emballage soigné & suivi",s:"Papier de soie, numéro de suivi par e-mail"},
-  {i:"chat",t:"Lien direct avec la créatrice",s:"Une question ? Fabienne vous répond elle-même"}];
+  {i:"chat",t:"Lien direct avec la créatrice",s:"Une question ? Je vous réponds moi-même"}];
 const reassureHTML=()=>REASSURE.map(r=>`<div><span class="badge-ico">${r.i==="flag"?'<span class="flag" aria-hidden="true"><i></i><i></i><i></i></span>':ico(r.i)}</span><strong>${r.t}</strong><span>${r.s}</span></div>`).join("");
 function reviewCard(r){const p=PRODUCTS.find(x=>x.id===r.p);return `<article class="review">${stars(r.s)}<p>${esc(r.t)}</p><footer><span><span class="who">${esc(r.n)}</span> · ${esc(r.city)}</span><span>${p?esc(p.name):""}</span></footer></article>`}
 function galleryHTML(list){return list.map(h=>{const p=PRODUCTS.find(x=>x.id===h.p);return `<figure>${art(p,0)}<figcaption><b>${esc(h.who)}</b>${esc(h.where)}</figcaption></figure>`}).join("")}
@@ -904,7 +904,7 @@ function summaryHTML(){
 
 function moreBand(){
   return `<aside class="more" aria-label="Autres modèles sur commande"><span class="more-ico">${ico("heart")}</span>
-  <div><h3>Envie d'un autre doudou ?</h3><p>Fabienne réalise de nombreux autres modèles sur commande. Écrivez-lui pour découvrir le catalogue complet et choisir le vôtre, dans les couleurs de votre choix.</p></div>
+  <div><h3>Envie d'un autre doudou ?</h3><p>Je réalise de nombreux autres modèles sur commande. Écrivez-moi pour découvrir le catalogue complet et choisir le vôtre, dans les couleurs de votre choix.</p></div>
   <div class="more-ctas"><button class="btn btn-primary" data-go="custom" data-preset="Peluche personnalisée">Me contacter ${ico("arrow")}</button><a class="btn btn-ghost" href="https://www.instagram.com/" target="_blank" rel="noopener">${ico("instagram")}Instagram</a></div></aside>`;
 }
 
@@ -915,7 +915,7 @@ V.home=()=>`
   <div class="hero-text">
     <span class="eyebrow">Atelier de crochet & tissage</span>
     <h1>Créations artisanales en crochet &amp; fil <em>faites avec amour</em></h1>
-    <p class="lead">Peluches douces, attrape-rêves et décorations de Noël, imaginés et réalisés à la main par Fabienne. Chaque pièce est unique, chaque colis est préparé avec soin.</p>
+    <p class="lead">Je m'appelle Fabienne : peluches douces, attrape-rêves et décorations de Noël, je les imagine et les réalise à la main. Chaque pièce est unique, chaque colis est préparé avec soin.</p>
     <div class="ctas"><button class="btn btn-primary" data-go="shop">Découvrir la boutique ${ico("arrow")}</button><button class="btn btn-ghost" data-go="product" data-id="surmesure">Créer mon attrape-rêves</button></div>
   </div>
   <div class="hero-art"><div class="hero-pics"><button class="frame photo" id="hero-frame" data-go="product" data-id="mandala-dore" aria-label="Voir l'attrape-rêves Mandala doré"><img src="img/mandala-dore.jpg" alt="Attrape-rêves Mandala doré au crochet, plumes brunes et perles en bois" width="900" height="900" fetchpriority="high"></button><button class="hero-small" data-go="product" data-id="dragon" aria-label="Voir le Dragon des Neiges"><img src="img/dragon.jpg" alt="Dragon des Neiges, peluche au crochet crème et bleu ardoise" width="900" height="900"></button></div><div class="note"><span class="hand">« Chaque nœud est fait à la main, avec patience. »</span></div></div>
@@ -931,7 +931,7 @@ V.home=()=>`
   <div class="sec-head"><div><span class="eyebrow">Trois façons de commander</span><h2>En stock, sur modèle ou sur-mesure</h2></div></div>
   <div class="modes">
     <div class="mode"><span class="pill stock">Prêt à l'envoi</span><h3>Déjà fabriqué, expédié vite</h3><p class="muted">Les pièces terminées à l'atelier. Le colis part sous 1 à 2 jours ouvrés.</p><p class="delay">Livraison en 3 à 6 jours</p><button class="link-btn" data-go="shop" data-mode="stock">Voir les pièces disponibles</button></div>
-    <div class="mode"><span class="pill order">Fait à la commande</span><h3>Un ancien modèle, refait pour vous</h3><p class="muted">Fabienne reproduit le modèle d'origine. De légères variations naturelles rendent chaque exemplaire unique.</p><p class="delay">Confection 5 à 10 jours + envoi 2 à 4 jours</p><button class="link-btn" data-go="shop" data-mode="order">Voir les modèles</button></div>
+    <div class="mode"><span class="pill order">Fait à la commande</span><h3>Un ancien modèle, refait pour vous</h3><p class="muted">Je reproduis le modèle d'origine. De légères variations naturelles rendent chaque exemplaire unique.</p><p class="delay">Confection 5 à 10 jours + envoi 2 à 4 jours</p><button class="link-btn" data-go="shop" data-mode="order">Voir les modèles</button></div>
     <div class="mode"><span class="pill custom">Sur-mesure</span><h3>Vos couleurs, votre création</h3><p class="muted">Composez votre attrape-rêves en ligne, ou décrivez un projet hors catalogue pour recevoir un devis.</p><p class="delay">Confection 10 à 14 jours + envoi 2 à 4 jours</p><button class="link-btn" data-go="custom">Demander un projet spécial</button></div>
   </div>
 </div></section>
@@ -939,7 +939,7 @@ V.home=()=>`
   <div class="frame" id="teaser-art">${art(PRODUCTS.find(p=>p.id==="surmesure"))}</div>
   <div class="teaser-text">
     <span class="eyebrow">Personnalisez votre attrape-rêves</span>
-    <h2>Choisissez vos couleurs, Fabienne le tisse pour vous</h2>
+    <h2>Choisissez vos couleurs, je le tisse pour vous</h2>
     <p class="muted">Essayez ici le cercle et les plumes. Taille, rubans et perles se choisissent sur la fiche produit.</p>
     <div id="teaser-opts" style="display:grid;gap:18px">${configurator("teaser")}</div>
     <div class="buy-row"><button class="btn btn-primary" data-go="product" data-id="surmesure">Continuer la personnalisation ${ico("arrow")}</button><span class="price" id="teaser-price"><small>dès </small>${eur(customPrice(S.custom))}</span></div>
@@ -1017,21 +1017,21 @@ V.product=()=>{
       <div class="pd-title">${modePill(p)}<h1 style="font-size:clamp(1.8rem,3.6vw,2.6rem)">${esc(p.name)}</h1><p class="muted">${esc(p.sub)}</p>
         <div class="pd-price" id="pd-price">${eur(isC?customPrice(S.custom):p.price)} <small>${p.draft?"prix provisoire · ":""}TVA non applicable</small></div></div>
       <p>${esc(p.desc)}</p>
-      ${isC?"":`<p class="muted small" style="display:flex;gap:8px;align-items:flex-start">${ico("heart")}<span>Chaque pièce est crochetée à la main par Fabienne, maille après maille, pendant plusieurs heures.</span></p>`}
+      ${isC?"":`<p class="muted small" style="display:flex;gap:8px;align-items:flex-start">${ico("heart")}<span>Je crochète chaque pièce à la main, maille après maille, pendant plusieurs heures.</span></p>`}
       ${p.mode==="order"?`<p class="callout">Modèle réalisé à la commande : votre pièce sera très proche de la photo, avec les petites variations naturelles du fait main.</p>`:""}
       ${isC?`<div class="panel"><h4>${ico("sparkle")}Personnalisation</h4><div id="pd-config" style="display:grid;gap:18px">${configurator("pd")}</div></div><div id="pd-summary">${summaryHTML()}</div>`:""}
       <div class="panel">
-        <label class="check"><input type="checkbox" id="gift-pd" data-bind="gift" ${S.gift?"checked":""}><span><b>Ajouter un emballage cadeau + mot doux rédigé à la main par Fabienne</b> <span class="muted">+ 3,90 €</span><br><span class="muted small">Papier de soie, ruban en coton et carte écrite à la plume.</span></span></label>
+        <label class="check"><input type="checkbox" id="gift-pd" data-bind="gift" ${S.gift?"checked":""}><span><b>Ajouter un emballage cadeau + un mot doux que j'écris à la main</b> <span class="muted">+ 3,90 €</span><br><span class="muted small">Papier de soie, ruban en coton et carte écrite à la plume.</span></span></label>
         <div id="gift-box" ${S.gift?"":"hidden"} style="display:grid;gap:10px">
-          <label for="gift-msg-pd" class="small"><b>Votre message</b> (Fabienne le recopiera à la main)</label>
+          <label for="gift-msg-pd" class="small"><b>Votre message</b> (je le recopierai à la main)</label>
           <textarea id="gift-msg-pd" data-bind="giftMsg" maxlength="220" placeholder="Joyeux anniversaire ma Lou, que tes rêves soient doux…">${esc(S.giftMsg)}</textarea>
           <div class="giftcard" id="gift-preview">${esc(S.giftMsg)||"Votre mot apparaîtra ici…"}<small>— écrit par Fabienne</small></div>
         </div>
       </div>
-      ${p.sold?`<p class="callout">Cette pièce a déjà trouvé sa maison. Fabienne peut la refaire sur commande, avec les petites variations naturelles du fait main.</p>
+      ${p.sold?`<p class="callout">Cette pièce a déjà trouvé sa maison. Je peux la refaire sur commande, avec les petites variations naturelles du fait main.</p>
       <div class="buy-row"><button class="btn btn-primary" data-go="custom" data-preset="Peluche personnalisée" data-ref="${p.id}">Demander à la refaire ${ico("arrow")}</button></div>`:`
-      ${p.mode==="stock"&&p.stock<=1?`<p class="muted small">Pièce unique : si elle trouve preneur, Fabienne peut la refaire sur commande.</p>`:""}
-      ${["peluches","reves","noel"].includes(p.cat)?`<div class="callout" style="display:grid;gap:6px"><span><b>Toutes les couleurs sont modifiables.</b> Sur demande, Fabienne réalise ce modèle dans les couleurs de votre choix.</span><button class="link-btn" style="justify-self:start" data-go="custom" data-preset="${p.cat==="reves"?"Attrape-rêves":p.cat==="noel"?"Décoration de Noël":"Peluche personnalisée"}" data-ref="${p.id}" data-color="1">Demander d'autres couleurs</button></div>`:""}
+      ${p.mode==="stock"&&p.stock<=1?`<p class="muted small">Pièce unique : si elle trouve preneur, je peux la refaire sur commande.</p>`:""}
+      ${["peluches","reves","noel"].includes(p.cat)?`<div class="callout" style="display:grid;gap:6px"><span><b>Toutes les couleurs sont modifiables.</b> Sur demande, je réalise ce modèle dans les couleurs de votre choix. <i class="hand" style="font-size:1.25rem;font-style:normal;white-space:nowrap">— Fabienne</i></span><button class="link-btn" style="justify-self:start" data-go="custom" data-preset="${p.cat==="reves"?"Attrape-rêves":p.cat==="noel"?"Décoration de Noël":"Peluche personnalisée"}" data-ref="${p.id}" data-color="1">Demander d'autres couleurs</button></div>`:""}
       <div class="buy-row">
         <div class="qty" role="group" aria-label="Quantité"><button data-act="pd-dec" aria-label="Diminuer">${ico("minus")}</button><output id="pd-qty">${S.pdQty}</output><button data-act="pd-inc" aria-label="Augmenter">${ico("plus")}</button></div>
         <button class="btn btn-primary" data-act="pd-add">${ico("cart")}${isC?"Ajouter ma création au panier":p.mode==="order"?"Commander ce modèle":"Ajouter au panier"}</button>
@@ -1111,7 +1111,7 @@ V.custom=()=>`
       <div class="field"><label for="cf-occ">Occasion</label><select id="cf-occ"><option>Naissance</option><option>Mariage</option><option>Anniversaire</option><option>Noël</option><option>Pour moi</option><option>Autre</option></select></div>
       <div class="field"><label for="cf-date">Date souhaitée</label><input type="date" id="cf-date"><span class="hint">Comptez au moins 3 semaines pour un projet spécial.</span></div>
       <div class="field"><label for="cf-budget">Budget indicatif</label><select id="cf-budget"><option>Moins de 50 €</option><option selected>50 à 100 €</option><option>100 à 200 €</option><option>Plus de 200 €</option><option>Je ne sais pas encore</option></select></div>
-      <div class="field full"><label for="cf-desc">Votre projet</label><textarea id="cf-desc" rows="5" placeholder="Ex. : un attrape-rêves de 60 cm pour l'arche de cérémonie, tons écru et sauge, avec nos initiales brodées sur un ruban…"></textarea><span class="err" id="err-desc" hidden>Décrivez votre projet en quelques mots pour que Fabienne puisse l'estimer.</span></div>
+      <div class="field full"><label for="cf-desc">Votre projet</label><textarea id="cf-desc" rows="5" placeholder="Ex. : un attrape-rêves de 60 cm pour l'arche de cérémonie, tons écru et sauge, avec nos initiales brodées sur un ruban…"></textarea><span class="err" id="err-desc" hidden>Décrivez votre projet en quelques mots pour que je puisse l'estimer.</span></div>
       <div class="field full"><span style="font-weight:700;font-size:.92rem">Photo d'inspiration <span class="muted" style="font-weight:400">(facultatif)</span></span>
         <label class="drop" id="drop" for="cf-file">${ico("upload")}<span id="drop-text"><b>Ajouter une image</b><br><span class="small muted">Glissez-la ici ou cliquez · JPG ou PNG</span></span><img id="drop-img" alt="Aperçu de votre inspiration" hidden></label>
         <input type="file" id="cf-file" accept="image/*" hidden></div>
@@ -1140,7 +1140,7 @@ V.reviews=()=>{
   <div class="reviews" id="rev-list">${S.reviews.map(reviewCard).join("")}</div>
   </div></section>
   <section class="band alt"><div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Galerie « Chez vous »</span><h2>Les créations dans leur nouvelle maison</h2><p class="muted">Envoyez-nous une photo ou identifiez l'atelier sur Instagram pour apparaître ici.</p></div></div>
+    <div class="sec-head"><div><span class="eyebrow">Galerie « Chez vous »</span><h2>Les créations dans leur nouvelle maison</h2><p class="muted">Envoyez-moi une photo ou identifiez l'atelier sur Instagram pour apparaître ici.</p></div></div>
     <div class="gallery">${galleryHTML(HOMES)}</div>
   </div></section>
   <section class="band"><div class="wrap" style="max-width:720px">
@@ -1158,11 +1158,11 @@ V.reviews=()=>{
 
 const FAQ=[
   ["Puis-je choisir d'autres couleurs ?","Oui : toutes les couleurs sont modifiables. Peluches, attrape-rêves et décorations de Noël peuvent être refaits sur commande dans les couleurs de votre choix. Sur chaque fiche, le lien « Demander d'autres couleurs » prépare votre demande.","custom"],
-  ["Je ne trouve pas le modèle que je cherche.","Fabienne réalise énormément d'autres modèles sur commande. Décrivez votre idée (et ajoutez une photo d'inspiration si vous en avez une) : elle vous répond avec un devis.","custom"],
+  ["Je ne trouve pas le modèle que je cherche.","Je réalise énormément d'autres modèles sur commande. Décrivez votre idée (et ajoutez une photo d'inspiration si vous en avez une) : je vous réponds avec un devis.","custom"],
   ["Les peluches conviennent-elles aux tout-petits ?","Cela dépend des yeux. L'abeille, l'épouvantail, le dragon, la grenouille et la pieuvre ont des yeux crochetés, sans pièce rapportée. Les autres peluches ont des yeux de sécurité : elles ne conviennent pas aux enfants de moins de 36 mois. L'information est rappelée dans l'onglet « Carnet de soins » de chaque fiche."],
   ["Quels sont les délais ?","Les pièces prêtes à l'envoi sont préparées en 1 à 2 jours, puis comptez 2 à 4 jours d'acheminement. Pour une création refaite sur commande ou sur-mesure, le délai vous est indiqué avec le devis. La date de livraison estimée s'affiche sur chaque fiche."],
   ["Où livrez-vous, et combien coûte l'envoi ?","Pour l'instant, en France métropolitaine uniquement, en point relais (Mondial Relay) ou à domicile (Colissimo). Les frais dépendent du poids du colis : à partir de 4,15 € en point relais. Ils s'affichent sur chaque fiche et dans le panier, avant la commande."],
-  ["Puis-je offrir une création ?","Oui : ajoutez l'emballage cadeau (+ 3,90 €). Papier de soie, ruban en coton, et un mot doux que Fabienne écrit à la main avec votre message."],
+  ["Puis-je offrir une création ?","Oui : ajoutez l'emballage cadeau (+ 3,90 €). Papier de soie, ruban en coton, et un mot doux que j'écris à la main avec votre message."],
   ["En quoi sont faites les créations ?","Peluches et décorations de Noël : fil 100 % acrylique certifié OEKO-TEX® Standard 100, rembourrage 100 % polyester. Attrape-rêves : fil de coton, cercle, plumes, rubans et perles. La composition est indiquée sur chaque fiche, onglet « Détails »."],
   ["Comment entretenir ma peluche ?","Lavage à la main à 30 °C avec un savon doux, sans frotter, puis séchage à plat. Pour un attrape-rêves : pas d'eau, un simple dépoussiérage (sèche-cheveux à froid ou plumeau). Les conseils complets sont dans l'onglet « Carnet de soins »."],
   ["Puis-je retourner un article ?","Oui, sous 14 jours pour les pièces de la boutique, frais de retour à votre charge. Les créations personnalisées (couleurs ou modèle sur-mesure) ne peuvent pas être retournées, c'est pourquoi chaque étape est validée avec vous."]
@@ -1170,15 +1170,15 @@ const FAQ=[
 V.faq=()=>`<section class="band" style="padding-top:40px"><div class="wrap" style="max-width:780px">
   <span class="eyebrow">Questions fréquentes</span><h1 style="font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:24px">Vos questions, nos réponses</h1>
   <div class="faq">${FAQ.map(([q,a,to])=>`<details><summary>${q}</summary><p>${a}</p>${to?`<button class="link-btn" data-go="${to}">Faire une demande</button>`:""}</details>`).join("")}</div>
-  <p class="muted" style="margin-top:28px">Une autre question ? Fabienne vous répond elle-même.</p>
-  <div style="margin-top:12px"><button class="btn btn-primary" data-go="custom">Écrire à Fabienne ${ico("arrow")}</button></div>
+  <p class="muted" style="margin-top:28px">Une autre question ? Je vous réponds moi-même.</p>
+  <div style="margin-top:12px"><button class="btn btn-primary" data-go="custom">M'écrire ${ico("arrow")}</button></div>
 </div></section>`;
 
 /* ---------- cart ---------- */
 function cartLines(){return S.cart.map(it=>{const p=PRODUCTS.find(x=>x.id===it.id);return {...lineOf(p,it.qty,it.custom),it,p,price:it.custom?customPrice(it.custom):p.price}})}
 const cartCount=()=>S.cart.reduce((a,i)=>a+i.qty,0);
 function addToCart(p,qty){
-  if(p.sold){toast("Cette pièce est vendue : demandez à Fabienne de la refaire");return}
+  if(p.sold){toast("Cette pièce est vendue : demandez-moi de la refaire");return}
   const custom=p.mode==="custom"?JSON.parse(JSON.stringify(S.custom)):null;
   const key=p.id+(custom?JSON.stringify(custom):"");
   const ex=S.cart.find(i=>i.key===key);
@@ -1321,7 +1321,7 @@ function bindCustomForm(){
     $("#err-name").hidden=!!name;$("#err-email").hidden=okE;$("#err-desc").hidden=!!desc;
     if(!name||!okE||!desc)return;
     $("#custom-form").hidden=true;
-    $("#custom-ok").innerHTML=`<div class="success"><h3>${ico("check")} Demande prête, ${esc(name.split(" ")[0])} !</h3><p>Projet : <b>${esc($("#cf-type").value)}</b> pour l'occasion « ${esc($("#cf-occ").value)} », budget ${esc($("#cf-budget").value.toLowerCase())}.</p><p>Fabienne répondrait sous 48 h à <b>${esc(email)}</b> avec un devis détaillé.</p><p class="mock-note">Maquette : la demande n'est pas réellement envoyée.</p><div><button class="btn btn-ghost" data-go="shop">Retour à la boutique</button></div></div>`;
+    $("#custom-ok").innerHTML=`<div class="success"><h3>${ico("check")} Demande prête, ${esc(name.split(" ")[0])} !</h3><p>Projet : <b>${esc($("#cf-type").value)}</b> pour l'occasion « ${esc($("#cf-occ").value)} », budget ${esc($("#cf-budget").value.toLowerCase())}.</p><p>Je vous répondrais sous 48 h à <b>${esc(email)}</b> avec un devis détaillé.</p><p class="mock-note">Maquette : la demande n'est pas réellement envoyée.</p><div><button class="btn btn-ghost" data-go="shop">Retour à la boutique</button></div></div>`;
   });
 }
 function bindReviewForm(){
