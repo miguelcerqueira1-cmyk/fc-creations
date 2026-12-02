@@ -111,6 +111,9 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
   « FC créations », domicile, déclaration trimestrielle, micro-BIC, franchise de TVA, versement
   libératoire OUI, diffusion INSEE non. **SIRET en attente** (numéro de dossier conservé par
   l'utilisateur).
+  **02/12/2026 : e-mail du guichet unique « 1 formalité en attente de régularisation »** → le dossier
+  est bloqué tant que la correction demandée n'est pas faite (motif à lire sur l'espace
+  e-procédures de l'INPI).
 - Banque : BoursoBank perso pour les achats de démarrage ; **Bourso Business** à ouvrir avec le
   SIREN (le compte perso ne doit pas recevoir les ventes).
 - Mail à envoyer à Rascol pour certificats EN 71 (yeux 8 mm, fibre Hoooked, Catona) — en
