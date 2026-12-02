@@ -63,7 +63,7 @@ côté) : prix accessibles qui rentabilisent ses créations, sans viser un salai
 | Catégorie | Créations et prix |
 |---|---|
 | Noël | Lutin 40 cm 39 € · Lutine 38 cm 39 € · Casse-noisette Soldat rouge 54 cm 59 € · Casse-noisette Boutons d'or 70 cm 79 € · Gnome des neiges 60 cm 59 € · Gnome des bois 60 cm 59 € |
-| Peluches | Baleines jaune / rose 7 cm 12 € · Chien, Tortue des mers, Pieuvre, Grenouille (10–15 cm) 22 € · Petit Bouc 29 € · Tortue Exploratrice 35 € · Lapin, Loup, Monstre, Épouvantail, Hippopotames ×2, Lion, Vache, Éléphant, Loutre 39 € · Gorille, Petit Voyageur 45 € · Dragon des Neiges 49 € · Abeille 50 cm 59 € |
+| Peluches | Baleines jaune / rose 7 cm 12 € · Chien, Tortue des mers, Pieuvre, Grenouille (10–15 cm) 22 € · Petit Bouc 29 € · Tortue Exploratrice 35 € · Lapin, Loup, Monstre, Épouvantail, Hippopotames ×2, Lion, Vache, Éléphant, Loutre 39 € · Gorille 30 cm, Petit Voyageur 40 cm 45 € · Dragon des Neiges 50 cm 59 € (02/12/2026, était 49 €) · Abeille 50 cm 59 € |
 | Attrape-rêves | Nuit marine, Mandala doré, Mandala Lune blanche, Sous-bois (Ø 50 cm) 65 € · triple Ciel d'été (20/15/10 cm) 49 € · personnalisé 29–45 € |
 | Vêtements | **retirés du site** (archivés : ensemble à franges, poncho, 2 pulls, 5 gilets, débardeur ; anciens prix provisoires 39–75 €) |
 
@@ -116,9 +116,8 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
   (ouate EN 71), Gründl / Catona / Yarn and Colors (fils EN71-3).
 
 ## 5. Prochaines étapes (par priorité)
-1. **Tailles exactes** à recevoir : gorille, petit voyageur, lion, vache, tortue exploratrice,
-   éléphant, loutre, dragon, bouc → ajouter `size`, réajuster les prix si besoin (dragon : 49 € ou
-   59 € selon le temps réel).
+1. ~~Tailles exactes~~ : reçues le 02/12/2026 (bouc ~21, loutre ~25, vache 25, tortue exploratrice 20,
+   éléphant 30, gorille 30, lion ~30, petit voyageur 40, dragon 50 cm) et ajoutées au site.
 2. **Vêtements** : dire lesquels remettre (depuis `VETEMENTS_ARCHIVE`) et leur prix.
    En attente aussi : perles « bois d'olivier », réponse « sous 48 h » et acompte de 30 % du
    formulaire sur-mesure (à confirmer) ; bouton « Voir les modèles » (fait à la commande) qui
