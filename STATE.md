@@ -118,6 +118,9 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
   aligner exactement sur le justificatif de local ; 2) dans l'activité principale, séparer la partie
   artisanale (fabrication) de la partie commerciale (vente) ; 3) supprimer la 2e activité (doublon).
   Attention : un 2e envoi mal corrigé = formalité invalidée.
+  17/12/2026 : à la correction, erreur « nous n'identifions plus le valideur Greffes » → la
+  correction a probablement retiré toute la partie commerciale (vente) : la vente doit rester
+  déclarée (nature commerciale) dans l'activité principale pour que le greffe reste dans le dossier.
 - Banque : BoursoBank perso pour les achats de démarrage ; **Bourso Business** à ouvrir avec le
   SIREN (le compte perso ne doit pas recevoir les ventes).
 - Mail à envoyer à Rascol pour certificats EN 71 (yeux 8 mm, fibre Hoooked, Catona) — en
