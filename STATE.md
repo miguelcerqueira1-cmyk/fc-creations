@@ -124,6 +124,11 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
   18/12/2026 : l'utilisateur **refait un nouveau dossier complet** sur le guichet unique, guidé
   écran par écran (identité, adresses identiques au justificatif, une seule activité principale
   artisanale + vente commerciale). Ne garder qu'un seul dossier actif.
+  Choix du nouveau dossier : activité principale unique (catégorie « Industrie et artisanat de
+  fabrication » → « textile, cuir, habillement »), début 01/01/2027, nom de domaine laissé vide
+  (à ajouter par modification une fois acheté), **versement libératoire NON** (foyer peu ou pas
+  imposable ; option possible plus tard), activité salariée simultanée (agent mairie) → prévoir la
+  demande de cumul d'activité accessoire auprès de l'employeur avant les premières ventes.
 - Banque : BoursoBank perso pour les achats de démarrage ; **Bourso Business** à ouvrir avec le
   SIREN (le compte perso ne doit pas recevoir les ventes).
 - Mail à envoyer à Rascol pour certificats EN 71 (yeux 8 mm, fibre Hoooked, Catona) — en
