@@ -129,6 +129,9 @@ moyennes 4–5 h 39 € · grandes ~10 h 59 € · exception 79 €. Matières t
   (à ajouter par modification une fois acheté), **versement libératoire NON** (foyer peu ou pas
   imposable ; option possible plus tard), activité salariée simultanée (agent mairie) → prévoir la
   demande de cumul d'activité accessoire auprès de l'employeur avant les premières ventes.
+  **18/12/2026 : nouveau dossier envoyé** sans message d'erreur (Sirène non diffusible, pas de
+  prospection, correspondance = entrepreneur). En attente du greffe / du SIRET. L'ancien dossier
+  n'a pas pu être supprimé (annulation demandée dans les observations).
 - Banque : BoursoBank perso pour les achats de démarrage ; **Bourso Business** à ouvrir avec le
   SIREN (le compte perso ne doit pas recevoir les ventes).
 - Mail à envoyer à Rascol pour certificats EN 71 (yeux 8 mm, fibre Hoooked, Catona) — en
